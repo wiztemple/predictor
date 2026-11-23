@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-22T10:35:31+00:00",
+ "generated_at": "2026-11-23T05:34:42+00:00",
  "lists": {
   "safe": {
    "label": "Safe 10",
@@ -9,13 +9,13 @@
      "week_start": "2026-11-17",
      "week_end": "2026-11-23",
      "locked_at": "2026-11-17T05:41:10.480026Z",
-     "won": 4,
+     "won": 9,
      "half_won": 0,
      "push": 0,
      "half_lost": 0,
      "lost": 1,
      "void": 0,
-     "pending": 5,
+     "pending": 0,
      "picks": [
       {
        "rank": 1,
@@ -42,8 +42,8 @@
        "selection": "1x",
        "label": "Twente or draw",
        "probability": 0.952,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "2-1"
       },
       {
        "rank": 3,
@@ -56,8 +56,8 @@
        "selection": "1x",
        "label": "Trabzonspor or draw",
        "probability": 0.9368,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "1-0"
       },
       {
        "rank": 4,
@@ -98,8 +98,8 @@
        "selection": "1x",
        "label": "Olympiakos or draw",
        "probability": 0.9302,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "6-2"
       },
       {
        "rank": 7,
@@ -112,8 +112,8 @@
        "selection": "x2",
        "label": "St. Gilloise or draw",
        "probability": 0.9279,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "0-1"
       },
       {
        "rank": 8,
@@ -126,8 +126,8 @@
        "selection": "1x",
        "label": "PAOK or draw",
        "probability": 0.9142,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "4-0"
       },
       {
        "rank": 9,
@@ -1085,9 +1085,9 @@
     }
    ],
    "record": {
-    "weeks": 6,
-    "picks": 65,
-    "won": 56,
+    "weeks": 7,
+    "picks": 70,
+    "won": 61,
     "half_won": 0,
     "perfect_weeks": 3
    }
@@ -1100,13 +1100,13 @@
      "week_start": "2026-11-17",
      "week_end": "2026-11-23",
      "locked_at": "2026-11-17T05:41:10.480026Z",
-     "won": 6,
+     "won": 7,
      "half_won": 0,
      "push": 0,
      "half_lost": 0,
      "lost": 3,
      "void": 0,
-     "pending": 1,
+     "pending": 0,
      "picks": [
       {
        "rank": 1,
@@ -1189,8 +1189,8 @@
        "selection": "under",
        "label": "Under 3.5",
        "probability": 0.768,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "1-2"
       },
       {
        "rank": 7,
@@ -2176,9 +2176,9 @@
     }
    ],
    "record": {
-    "weeks": 6,
-    "picks": 68,
-    "won": 47,
+    "weeks": 7,
+    "picks": 69,
+    "won": 48,
     "half_won": 0,
     "perfect_weeks": 0
    }
@@ -2191,13 +2191,13 @@
      "week_start": "2026-11-17",
      "week_end": "2026-11-23",
      "locked_at": "2026-11-17T05:41:10.480026Z",
-     "won": 4,
+     "won": 7,
      "half_won": 0,
      "push": 0,
      "half_lost": 0,
-     "lost": 0,
+     "lost": 2,
      "void": 0,
-     "pending": 6,
+     "pending": 1,
      "picks": [
       {
        "rank": 1,
@@ -2224,8 +2224,8 @@
        "selection": "under",
        "label": "Under 3.5",
        "probability": 0.6243,
-       "state": "pending",
-       "score": null
+       "state": "lost",
+       "score": "4-4"
       },
       {
        "rank": 3,
@@ -2238,8 +2238,8 @@
        "selection": "under",
        "label": "Under 3.5",
        "probability": 0.6239,
-       "state": "pending",
-       "score": null
+       "state": "lost",
+       "score": "4-0"
       },
       {
        "rank": 4,
@@ -2252,8 +2252,8 @@
        "selection": "under",
        "label": "Under 3.5",
        "probability": 0.6236,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "1-0"
       },
       {
        "rank": 5,
@@ -2308,8 +2308,8 @@
        "selection": "x2",
        "label": "Odense or draw",
        "probability": 0.6219,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "1-2"
       },
       {
        "rank": 9,
@@ -2336,8 +2336,8 @@
        "selection": "over",
        "label": "Over 2.5",
        "probability": 0.6217,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "3-1"
       }
      ]
     },
@@ -3268,8 +3268,8 @@
    ],
    "record": {
     "weeks": 6,
-    "picks": 64,
-    "won": 42,
+    "picks": 69,
+    "won": 45,
     "half_won": 0,
     "perfect_weeks": 0
    }
@@ -3282,13 +3282,13 @@
      "week_start": "2026-11-17",
      "week_end": "2026-11-23",
      "locked_at": "2026-11-17T05:41:10.480026Z",
-     "won": 4,
+     "won": 6,
      "half_won": 0,
      "push": 0,
      "half_lost": 0,
-     "lost": 2,
+     "lost": 4,
      "void": 0,
-     "pending": 4,
+     "pending": 0,
      "picks": [
       {
        "rank": 1,
@@ -3301,8 +3301,8 @@
        "selection": "under",
        "label": "Under 2.5",
        "probability": 0.4996,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "0-2"
       },
       {
        "rank": 2,
@@ -3371,8 +3371,8 @@
        "selection": "under",
        "label": "Under 2.5",
        "probability": 0.4982,
-       "state": "pending",
-       "score": null
+       "state": "lost",
+       "score": "4-0"
       },
       {
        "rank": 7,
@@ -3413,8 +3413,8 @@
        "selection": "under",
        "label": "Under 3.5",
        "probability": 0.4975,
-       "state": "pending",
-       "score": null
+       "state": "lost",
+       "score": "3-2"
       },
       {
        "rank": 10,
@@ -3427,8 +3427,8 @@
        "selection": "under",
        "label": "Under 2.5",
        "probability": 0.4965,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "1-1"
       }
      ]
     },
@@ -4358,9 +4358,9 @@
     }
    ],
    "record": {
-    "weeks": 5,
-    "picks": 64,
-    "won": 35,
+    "weeks": 6,
+    "picks": 68,
+    "won": 37,
     "half_won": 0,
     "perfect_weeks": 0
    }
@@ -4373,13 +4373,13 @@
      "week_start": "2026-11-17",
      "week_end": "2026-11-23",
      "locked_at": "2026-11-17T05:41:10.480026Z",
-     "won": 3,
+     "won": 8,
      "half_won": 0,
      "push": 0,
      "half_lost": 0,
      "lost": 2,
      "void": 0,
-     "pending": 5,
+     "pending": 0,
      "picks": [
       {
        "rank": 1,
@@ -4406,8 +4406,8 @@
        "selection": "home",
        "label": "Twente win",
        "probability": 0.8495,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "2-1"
       },
       {
        "rank": 3,
@@ -4448,8 +4448,8 @@
        "selection": "home",
        "label": "Trabzonspor win",
        "probability": 0.8046,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "1-0"
       },
       {
        "rank": 6,
@@ -4462,8 +4462,8 @@
        "selection": "away",
        "label": "St. Gilloise win",
        "probability": 0.783,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "0-1"
       },
       {
        "rank": 7,
@@ -4490,8 +4490,8 @@
        "selection": "home",
        "label": "Ajax win",
        "probability": 0.7579,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "3-0"
       },
       {
        "rank": 9,
@@ -4504,8 +4504,8 @@
        "selection": "home",
        "label": "Barcelona win",
        "probability": 0.75,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "3-2"
       },
       {
        "rank": 10,
@@ -5449,9 +5449,9 @@
     }
    ],
    "record": {
-    "weeks": 6,
-    "picks": 65,
-    "won": 52,
+    "weeks": 7,
+    "picks": 70,
+    "won": 57,
     "half_won": 0,
     "perfect_weeks": 0
    }
@@ -5464,13 +5464,13 @@
      "week_start": "2026-11-17",
      "week_end": "2026-11-23",
      "locked_at": "2026-11-17T05:41:10.480026Z",
-     "won": 2,
+     "won": 6,
      "half_won": 0,
      "push": 0,
      "half_lost": 0,
      "lost": 4,
      "void": 0,
-     "pending": 4,
+     "pending": 0,
      "picks": [
       {
        "rank": 1,
@@ -5497,8 +5497,8 @@
        "selection": "over",
        "label": "Over 2.5",
        "probability": 0.7163,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "3-2"
       },
       {
        "rank": 3,
@@ -5553,8 +5553,8 @@
        "selection": "over",
        "label": "Over 2.5",
        "probability": 0.6972,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "2-1"
       },
       {
        "rank": 7,
@@ -5567,8 +5567,8 @@
        "selection": "over",
        "label": "Over 2.5",
        "probability": 0.6959,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "2-2"
       },
       {
        "rank": 8,
@@ -5595,8 +5595,8 @@
        "selection": "over",
        "label": "Over 2.5",
        "probability": 0.6849,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "3-2"
       },
       {
        "rank": 10,
@@ -6540,9 +6540,9 @@
     }
    ],
    "record": {
-    "weeks": 6,
-    "picks": 66,
-    "won": 43,
+    "weeks": 7,
+    "picks": 70,
+    "won": 47,
     "half_won": 0,
     "perfect_weeks": 0
    }
@@ -6555,13 +6555,13 @@
      "week_start": "2026-11-17",
      "week_end": "2026-11-23",
      "locked_at": "2026-11-17T05:41:10.480026Z",
-     "won": 4,
+     "won": 6,
      "half_won": 0,
      "push": 0,
      "half_lost": 0,
      "lost": 3,
      "void": 0,
-     "pending": 3,
+     "pending": 1,
      "picks": [
       {
        "rank": 1,
@@ -6588,8 +6588,8 @@
        "selection": "yes",
        "label": "Both teams score",
        "probability": 0.6662,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "3-2"
       },
       {
        "rank": 3,
@@ -6630,8 +6630,8 @@
        "selection": "yes",
        "label": "Both teams score",
        "probability": 0.6599,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "2-2"
       },
       {
        "rank": 6,
@@ -7632,8 +7632,8 @@
    ],
    "record": {
     "weeks": 6,
-    "picks": 67,
-    "won": 40,
+    "picks": 69,
+    "won": 42,
     "half_won": 0,
     "perfect_weeks": 0
    }
@@ -7646,13 +7646,13 @@
      "week_start": "2026-11-17",
      "week_end": "2026-11-23",
      "locked_at": "2026-11-17T05:41:10.480026Z",
-     "won": 2,
+     "won": 4,
      "half_won": 1,
-     "push": 0,
+     "push": 1,
      "half_lost": 0,
-     "lost": 2,
+     "lost": 3,
      "void": 0,
-     "pending": 5,
+     "pending": 1,
      "picks": [
       {
        "rank": 1,
@@ -7707,8 +7707,8 @@
        "selection": "away:1",
        "label": "Oud-Heverlee Leuven +1",
        "probability": 0.588,
-       "state": "pending",
-       "score": null
+       "state": "push",
+       "score": "1-0"
       },
       {
        "rank": 5,
@@ -7749,8 +7749,8 @@
        "selection": "away:0.25",
        "label": "Genoa +0.25",
        "probability": 0.5871,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "0-2"
       },
       {
        "rank": 8,
@@ -7763,8 +7763,8 @@
        "selection": "home:-0.25",
        "label": "Kasimpasa \u22120.25",
        "probability": 0.5869,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "2-1"
       },
       {
        "rank": 9,
@@ -7791,8 +7791,8 @@
        "selection": "away:-0.5",
        "label": "Rosenborg \u22120.5",
        "probability": 0.5862,
-       "state": "pending",
-       "score": null
+       "state": "lost",
+       "score": "2-2"
       }
      ]
     },
@@ -8723,8 +8723,8 @@
    ],
    "record": {
     "weeks": 6,
-    "picks": 62,
-    "won": 29,
+    "picks": 65,
+    "won": 31,
     "half_won": 8,
     "perfect_weeks": 0
    }
