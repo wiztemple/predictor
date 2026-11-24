@@ -1,57 +1,62 @@
 {
- "generated_at": "2026-11-23T05:34:46+00:00",
+ "generated_at": "2026-11-24T05:34:20+00:00",
  "per_day": 10,
- "log_entries": 9308,
+ "log_entries": 9483,
  "first_logged": "2026-10-06T07:32:25.475774Z",
- "settled": 1167,
+ "settled": 1177,
  "top": {
-  "n": 291,
-  "won": 251,
-  "hit_rate": 0.8625429553264605,
-  "avg_probability": 0.848566323024055,
+  "n": 299,
+  "won": 258,
+  "hit_rate": 0.862876254180602,
+  "avg_probability": 0.8470578595317726,
   "vs_market": {
-   "n": 14,
-   "ours": 0.8488071428571428,
-   "market": 0.8507089544182841
+   "n": 15,
+   "ours": 0.8418599999999999,
+   "market": 0.852901631689549
   }
  },
  "all": {
-  "n": 1159,
-  "won": 931,
-  "hit_rate": 0.8032786885245902,
-  "avg_probability": 0.8054572044866263,
+  "n": 1169,
+  "won": 940,
+  "hit_rate": 0.8041060735671514,
+  "avg_probability": 0.8052600513259195,
   "vs_market": {
-   "n": 37,
-   "ours": 0.8203162162162162,
-   "market": 0.807995948601761
+   "n": 39,
+   "ours": 0.8164358974358974,
+   "market": 0.8118730339805044
   }
  },
  "by_market": {
   "double_chance": {
-   "n": 154,
-   "won": 136,
-   "hit_rate": 0.8831168831168831,
-   "avg_probability": 0.8800999999999999,
+   "n": 155,
+   "won": 137,
+   "hit_rate": 0.8838709677419355,
+   "avg_probability": 0.8792258064516129,
    "vs_market": {
-    "n": 14,
-    "ours": 0.8488071428571428,
-    "market": 0.8507089544182841
+    "n": 15,
+    "ours": 0.8418599999999999,
+    "market": 0.852901631689549
    }
   },
   "ou_1_5": {
-   "n": 109,
-   "won": 92,
-   "hit_rate": 0.8440366972477065,
-   "avg_probability": 0.8171027522935779
+   "n": 114,
+   "won": 97,
+   "hit_rate": 0.8508771929824561,
+   "avg_probability": 0.8168991228070176
   },
   "ou_3_5": {
-   "n": 28,
-   "won": 23,
-   "hit_rate": 0.8214285714285714,
-   "avg_probability": 0.7976142857142856
+   "n": 30,
+   "won": 24,
+   "hit_rate": 0.8,
+   "avg_probability": 0.79546
   }
  },
  "days": [
+  {
+   "day": "2026-11-23",
+   "n": 8,
+   "won": 7
+  },
   {
    "day": "2026-11-22",
    "n": 10,
@@ -196,14 +201,113 @@
    "day": "2026-10-17",
    "n": 10,
    "won": 8
-  },
-  {
-   "day": "2026-10-16",
-   "n": 14,
-   "won": 12
   }
  ],
  "recent": [
+  {
+   "match_id": "9eece87bdb99",
+   "league": "SP1",
+   "kickoff": "2026-11-23T20:00:00Z",
+   "home": "Levante",
+   "away": "Elche",
+   "label": "Over 1.5",
+   "market": "ou_1_5",
+   "probability": 0.7839,
+   "state": "won",
+   "score": "1-1",
+   "logged_at": "2026-11-23T05:31:46.099422Z"
+  },
+  {
+   "match_id": "aa05d92333d0",
+   "league": "I1",
+   "kickoff": "2026-11-23T19:45:00Z",
+   "home": "Monza",
+   "away": "Fiorentina",
+   "label": "Over 1.5",
+   "market": "ou_1_5",
+   "probability": 0.8143,
+   "state": "won",
+   "score": "3-0",
+   "logged_at": "2026-11-23T05:31:46.099422Z"
+  },
+  {
+   "match_id": "ca41dd9d9a22",
+   "league": "F2",
+   "kickoff": "2026-11-23T19:45:00Z",
+   "home": "Sochaux",
+   "away": "Dunkerque",
+   "label": "Under 3.5",
+   "market": "ou_3_5",
+   "probability": 0.7739,
+   "state": "lost",
+   "score": "2-3",
+   "logged_at": "2026-11-22T05:45:28.503990Z"
+  },
+  {
+   "match_id": "1873949f1006",
+   "league": "F2",
+   "kickoff": "2026-11-23T19:45:00Z",
+   "home": "Nantes",
+   "away": "Grenoble",
+   "label": "Nantes or draw",
+   "market": "double_chance",
+   "probability": 0.7446,
+   "state": "won",
+   "score": "1-0",
+   "logged_at": "2026-11-22T05:45:28.503990Z"
+  },
+  {
+   "match_id": "82584cc842ce",
+   "league": "SP2",
+   "kickoff": "2026-11-23T19:30:00Z",
+   "home": "Ceuta",
+   "away": "Almeria",
+   "label": "Over 1.5",
+   "market": "ou_1_5",
+   "probability": 0.8101,
+   "state": "won",
+   "score": "2-3",
+   "logged_at": "2026-11-23T05:31:46.099422Z"
+  },
+  {
+   "match_id": "428ab9031901",
+   "league": "DNK",
+   "kickoff": "2026-11-23T18:00:00Z",
+   "home": "Brondby",
+   "away": "Midtjylland",
+   "label": "Over 1.5",
+   "market": "ou_1_5",
+   "probability": 0.7977,
+   "state": "won",
+   "score": "0-2",
+   "logged_at": "2026-11-23T05:31:46.099422Z"
+  },
+  {
+   "match_id": "31ef6ba316ee",
+   "league": "T1",
+   "kickoff": "2026-11-23T17:00:00Z",
+   "home": "Buyuksehyr",
+   "away": "Corum",
+   "label": "Over 1.5",
+   "market": "ou_1_5",
+   "probability": 0.8563,
+   "state": "won",
+   "score": "4-2",
+   "logged_at": "2026-11-23T05:31:46.099422Z"
+  },
+  {
+   "match_id": "ca1f43e9a17a",
+   "league": "G1",
+   "kickoff": "2026-11-23T15:00:00Z",
+   "home": "Asteras Tripolis",
+   "away": "Aris",
+   "label": "Under 3.5",
+   "market": "ou_3_5",
+   "probability": 0.7567,
+   "state": "won",
+   "score": "0-1",
+   "logged_at": "2026-11-23T05:31:46.099422Z"
+  },
   {
    "match_id": "ee7a2b9d26de",
    "league": "G1",
@@ -878,110 +982,6 @@
    "probability": 0.935,
    "state": "won",
    "score": "1-0",
-   "logged_at": "2026-11-07T07:12:48.825028Z"
-  },
-  {
-   "match_id": "8c5e22b63947",
-   "league": "F1",
-   "kickoff": "2026-11-07T20:05:00Z",
-   "home": "Paris SG",
-   "away": "Troyes",
-   "label": "Paris SG or draw",
-   "market": "double_chance",
-   "probability": 0.9515,
-   "state": "won",
-   "score": "1-0",
-   "logged_at": "2026-11-07T07:12:48.825028Z"
-  },
-  {
-   "match_id": "8a4eed220eb8",
-   "league": "I1",
-   "kickoff": "2026-11-07T19:45:00Z",
-   "home": "Roma",
-   "away": "Sassuolo",
-   "label": "Roma or draw",
-   "market": "double_chance",
-   "probability": 0.8973,
-   "state": "won",
-   "score": "3-0",
-   "logged_at": "2026-11-07T07:12:48.825028Z"
-  },
-  {
-   "match_id": "58bc44ab49d5",
-   "league": "NOR",
-   "kickoff": "2026-11-07T17:00:00Z",
-   "home": "Rosenborg",
-   "away": "Start",
-   "label": "Rosenborg or draw",
-   "market": "double_chance",
-   "probability": 0.9037,
-   "state": "won",
-   "score": "4-1",
-   "logged_at": "2026-11-07T07:12:48.825028Z"
-  },
-  {
-   "match_id": "2749819a2626",
-   "league": "SWZ",
-   "kickoff": "2026-11-07T17:00:00Z",
-   "home": "Luzern",
-   "away": "Young Boys",
-   "label": "Over 1.5",
-   "market": "ou_1_5",
-   "probability": 0.8921,
-   "state": "won",
-   "score": "2-3",
-   "logged_at": "2026-11-06T10:32:16.035463Z"
-  },
-  {
-   "match_id": "26dc5cc5ec94",
-   "league": "POL",
-   "kickoff": "2026-11-07T16:30:00Z",
-   "home": "Gornik Zabrze",
-   "away": "Wieczysta Krakow",
-   "label": "Gornik Zabrze or draw",
-   "market": "double_chance",
-   "probability": 0.8638,
-   "state": "won",
-   "score": "2-1",
-   "logged_at": "2026-11-07T07:12:48.825028Z"
-  },
-  {
-   "match_id": "0954851f4877",
-   "league": "T1",
-   "kickoff": "2026-11-07T16:00:00Z",
-   "home": "Galatasaray",
-   "away": "Amedspor",
-   "label": "Over 1.5",
-   "market": "ou_1_5",
-   "probability": 0.8572,
-   "state": "won",
-   "score": "4-3",
-   "logged_at": "2026-11-07T07:12:48.825028Z"
-  },
-  {
-   "match_id": "cd74f0f2cd37",
-   "league": "E0",
-   "kickoff": "2026-11-07T15:00:00Z",
-   "home": "Arsenal",
-   "away": "Hull",
-   "label": "Arsenal or draw",
-   "market": "double_chance",
-   "probability": 0.8948,
-   "state": "won",
-   "score": "1-0",
-   "logged_at": "2026-11-07T07:12:48.825028Z"
-  },
-  {
-   "match_id": "7fb4951d8c7b",
-   "league": "D1",
-   "kickoff": "2026-11-07T14:30:00Z",
-   "home": "Mainz",
-   "away": "Bayern Munich",
-   "label": "Over 1.5",
-   "market": "ou_1_5",
-   "probability": 0.8813,
-   "state": "won",
-   "score": "1-2",
    "logged_at": "2026-11-07T07:12:48.825028Z"
   }
  ]
