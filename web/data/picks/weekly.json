@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-25T05:34:35+00:00",
+ "generated_at": "2026-11-26T06:30:06+00:00",
  "lists": {
   "safe": {
    "label": "Safe 10",
@@ -1254,13 +1254,13 @@
      "week_start": "2026-11-24",
      "week_end": "2026-11-30",
      "locked_at": "2026-11-24T05:31:31.444156Z",
-     "won": 0,
+     "won": 1,
      "half_won": 0,
      "push": 0,
      "half_lost": 0,
      "lost": 0,
      "void": 0,
-     "pending": 10,
+     "pending": 9,
      "picks": [
       {
        "rank": 1,
@@ -1329,8 +1329,8 @@
        "selection": "over",
        "label": "Over 1.5",
        "probability": 0.7687,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "1-1"
       },
       {
        "rank": 6,
@@ -2485,8 +2485,8 @@
    ],
    "record": {
     "weeks": 7,
-    "picks": 69,
-    "won": 48,
+    "picks": 70,
+    "won": 49,
     "half_won": 0,
     "perfect_weeks": 0
    }
