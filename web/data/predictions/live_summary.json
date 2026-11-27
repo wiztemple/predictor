@@ -1,9 +1,9 @@
 {
  "primary_model": "blend",
  "first_logged": "2026-10-06T06:14:01+00:00",
- "n_logged_matches": 1550,
+ "n_logged_matches": 1573,
  "n_scored": 1206,
- "n_pending": 325,
+ "n_pending": 348,
  "n_void": 19,
  "model": {
   "n": 1206,
@@ -290,22 +290,6 @@
    "outcome": null
   },
   {
-   "id": "c530593f978a",
-   "league": "SP2",
-   "kickoff": "2026-12-06T17:30:00Z",
-   "home": "Ceuta",
-   "away": "Albacete",
-   "logged_at": "2026-11-27T05:31:57Z",
-   "probabilities": {
-    "home": 0.3402,
-    "draw": 0.2827,
-    "away": 0.3772
-   },
-   "state": "pending",
-   "score": null,
-   "outcome": null
-  },
-  {
    "id": "dabf755f0013",
    "league": "G1",
    "kickoff": "2026-12-06T17:30:00Z",
@@ -322,16 +306,16 @@
    "outcome": null
   },
   {
-   "id": "baf5f959add3",
-   "league": "SP1",
+   "id": "c530593f978a",
+   "league": "SP2",
    "kickoff": "2026-12-06T17:30:00Z",
-   "home": "Getafe",
-   "away": "Valencia",
+   "home": "Ceuta",
+   "away": "Albacete",
    "logged_at": "2026-11-27T05:31:57Z",
    "probabilities": {
-    "home": 0.3781,
-    "draw": 0.3239,
-    "away": 0.298
+    "home": 0.3402,
+    "draw": 0.2827,
+    "away": 0.3772
    },
    "state": "pending",
    "score": null,
@@ -348,6 +332,22 @@
     "home": 0.4107,
     "draw": 0.2839,
     "away": 0.3053
+   },
+   "state": "pending",
+   "score": null,
+   "outcome": null
+  },
+  {
+   "id": "baf5f959add3",
+   "league": "SP1",
+   "kickoff": "2026-12-06T17:30:00Z",
+   "home": "Getafe",
+   "away": "Valencia",
+   "logged_at": "2026-11-27T05:31:57Z",
+   "probabilities": {
+    "home": 0.3781,
+    "draw": 0.3239,
+    "away": 0.298
    },
    "state": "pending",
    "score": null,
@@ -386,22 +386,6 @@
    "outcome": null
   },
   {
-   "id": "f4400180a039",
-   "league": "D1",
-   "kickoff": "2026-12-06T16:30:00Z",
-   "home": "Elversberg",
-   "away": "Stuttgart",
-   "logged_at": "2026-11-27T05:31:57Z",
-   "probabilities": {
-    "home": 0.3116,
-    "draw": 0.2496,
-    "away": 0.4388
-   },
-   "state": "pending",
-   "score": null,
-   "outcome": null
-  },
-  {
    "id": "269290fc50b0",
    "league": "E0",
    "kickoff": "2026-12-06T16:30:00Z",
@@ -412,6 +396,22 @@
     "home": 0.1639,
     "draw": 0.2327,
     "away": 0.6033
+   },
+   "state": "pending",
+   "score": null,
+   "outcome": null
+  },
+  {
+   "id": "f4400180a039",
+   "league": "D1",
+   "kickoff": "2026-12-06T16:30:00Z",
+   "home": "Elversberg",
+   "away": "Stuttgart",
+   "logged_at": "2026-11-27T05:31:57Z",
+   "probabilities": {
+    "home": 0.3116,
+    "draw": 0.2496,
+    "away": 0.4388
    },
    "state": "pending",
    "score": null,
@@ -450,22 +450,6 @@
    "outcome": null
   },
   {
-   "id": "6c78a7d16724",
-   "league": "G1",
-   "kickoff": "2026-12-06T16:00:00Z",
-   "home": "OFI Crete",
-   "away": "Iraklis",
-   "logged_at": "2026-11-27T05:31:57Z",
-   "probabilities": {
-    "home": 0.4725,
-    "draw": 0.2868,
-    "away": 0.2406
-   },
-   "state": "pending",
-   "score": null,
-   "outcome": null
-  },
-  {
    "id": "e35ee1aa43fb",
    "league": "T1",
    "kickoff": "2026-12-06T16:00:00Z",
@@ -476,54 +460,6 @@
     "home": 0.6941,
     "draw": 0.1766,
     "away": 0.1293
-   },
-   "state": "pending",
-   "score": null,
-   "outcome": null
-  },
-  {
-   "id": "a4aafc5fbe83",
-   "league": "AUT",
-   "kickoff": "2026-12-06T16:00:00Z",
-   "home": "Sturm Graz",
-   "away": "Austria Vienna",
-   "logged_at": "2026-11-27T05:31:57Z",
-   "probabilities": {
-    "home": 0.5627,
-    "draw": 0.2486,
-    "away": 0.1887
-   },
-   "state": "pending",
-   "score": null,
-   "outcome": null
-  },
-  {
-   "id": "dc057cef1f3e",
-   "league": "NOR",
-   "kickoff": "2026-12-06T16:00:00Z",
-   "home": "Tromso",
-   "away": "Start",
-   "logged_at": "2026-11-27T05:31:57Z",
-   "probabilities": {
-    "home": 0.6653,
-    "draw": 0.186,
-    "away": 0.1486
-   },
-   "state": "pending",
-   "score": null,
-   "outcome": null
-  },
-  {
-   "id": "603f0f001ffc",
-   "league": "NOR",
-   "kickoff": "2026-12-06T16:00:00Z",
-   "home": "KFUM Oslo",
-   "away": "Fredrikstad",
-   "logged_at": "2026-11-27T05:31:57Z",
-   "probabilities": {
-    "home": 0.4253,
-    "draw": 0.2602,
-    "away": 0.3145
    },
    "state": "pending",
    "score": null,
@@ -546,6 +482,70 @@
    "outcome": null
   },
   {
+   "id": "6c78a7d16724",
+   "league": "G1",
+   "kickoff": "2026-12-06T16:00:00Z",
+   "home": "OFI Crete",
+   "away": "Iraklis",
+   "logged_at": "2026-11-27T05:31:57Z",
+   "probabilities": {
+    "home": 0.4725,
+    "draw": 0.2868,
+    "away": 0.2406
+   },
+   "state": "pending",
+   "score": null,
+   "outcome": null
+  },
+  {
+   "id": "dc057cef1f3e",
+   "league": "NOR",
+   "kickoff": "2026-12-06T16:00:00Z",
+   "home": "Tromso",
+   "away": "Start",
+   "logged_at": "2026-11-27T05:31:57Z",
+   "probabilities": {
+    "home": 0.6653,
+    "draw": 0.186,
+    "away": 0.1486
+   },
+   "state": "pending",
+   "score": null,
+   "outcome": null
+  },
+  {
+   "id": "a4aafc5fbe83",
+   "league": "AUT",
+   "kickoff": "2026-12-06T16:00:00Z",
+   "home": "Sturm Graz",
+   "away": "Austria Vienna",
+   "logged_at": "2026-11-27T05:31:57Z",
+   "probabilities": {
+    "home": 0.5627,
+    "draw": 0.2486,
+    "away": 0.1887
+   },
+   "state": "pending",
+   "score": null,
+   "outcome": null
+  },
+  {
+   "id": "603f0f001ffc",
+   "league": "NOR",
+   "kickoff": "2026-12-06T16:00:00Z",
+   "home": "KFUM Oslo",
+   "away": "Fredrikstad",
+   "logged_at": "2026-11-27T05:31:57Z",
+   "probabilities": {
+    "home": 0.4253,
+    "draw": 0.2602,
+    "away": 0.3145
+   },
+   "state": "pending",
+   "score": null,
+   "outcome": null
+  },
+  {
    "id": "3f6fed7a6df3",
    "league": "N1",
    "kickoff": "2026-12-06T15:45:00Z",
@@ -556,22 +556,6 @@
     "home": 0.3444,
     "draw": 0.2698,
     "away": 0.3858
-   },
-   "state": "pending",
-   "score": null,
-   "outcome": null
-  },
-  {
-   "id": "3ac74406c2e1",
-   "league": "P1",
-   "kickoff": "2026-12-06T15:30:00Z",
-   "home": "Rio Ave",
-   "away": "Casa Pia",
-   "logged_at": "2026-11-27T05:31:57Z",
-   "probabilities": {
-    "home": 0.4077,
-    "draw": 0.2799,
-    "away": 0.3124
    },
    "state": "pending",
    "score": null,
@@ -604,6 +588,22 @@
     "home": 0.6048,
     "draw": 0.2571,
     "away": 0.1381
+   },
+   "state": "pending",
+   "score": null,
+   "outcome": null
+  },
+  {
+   "id": "3ac74406c2e1",
+   "league": "P1",
+   "kickoff": "2026-12-06T15:30:00Z",
+   "home": "Rio Ave",
+   "away": "Casa Pia",
+   "logged_at": "2026-11-27T05:31:57Z",
+   "probabilities": {
+    "home": 0.4077,
+    "draw": 0.2799,
+    "away": 0.3124
    },
    "state": "pending",
    "score": null,
@@ -674,38 +674,6 @@
    "outcome": null
   },
   {
-   "id": "85cf155f7e86",
-   "league": "E0",
-   "kickoff": "2026-12-06T14:00:00Z",
-   "home": "Everton",
-   "away": "Fulham",
-   "logged_at": "2026-11-27T05:31:57Z",
-   "probabilities": {
-    "home": 0.4103,
-    "draw": 0.2896,
-    "away": 0.3002
-   },
-   "state": "pending",
-   "score": null,
-   "outcome": null
-  },
-  {
-   "id": "e6df0a91d730",
-   "league": "E0",
-   "kickoff": "2026-12-06T14:00:00Z",
-   "home": "Newcastle",
-   "away": "Sunderland",
-   "logged_at": "2026-11-27T05:31:57Z",
-   "probabilities": {
-    "home": 0.498,
-    "draw": 0.2616,
-    "away": 0.2404
-   },
-   "state": "pending",
-   "score": null,
-   "outcome": null
-  },
-  {
    "id": "3e9f4e9dd14b",
    "league": "F1",
    "kickoff": "2026-12-06T14:00:00Z",
@@ -722,16 +690,16 @@
    "outcome": null
   },
   {
-   "id": "58d447040e72",
-   "league": "G1",
+   "id": "f1ba337a26b9",
+   "league": "I2",
    "kickoff": "2026-12-06T14:00:00Z",
-   "home": "Asteras Tripolis",
-   "away": "Kifisia",
+   "home": "Avellino",
+   "away": "Sudtirol",
    "logged_at": "2026-11-27T05:31:57Z",
    "probabilities": {
-    "home": 0.3725,
-    "draw": 0.3184,
-    "away": 0.309
+    "home": 0.4685,
+    "draw": 0.304,
+    "away": 0.2275
    },
    "state": "pending",
    "score": null,
@@ -770,16 +738,48 @@
    "outcome": null
   },
   {
-   "id": "f1ba337a26b9",
-   "league": "I2",
+   "id": "58d447040e72",
+   "league": "G1",
    "kickoff": "2026-12-06T14:00:00Z",
-   "home": "Avellino",
-   "away": "Sudtirol",
+   "home": "Asteras Tripolis",
+   "away": "Kifisia",
    "logged_at": "2026-11-27T05:31:57Z",
    "probabilities": {
-    "home": 0.4685,
-    "draw": 0.304,
-    "away": 0.2275
+    "home": 0.3725,
+    "draw": 0.3184,
+    "away": 0.309
+   },
+   "state": "pending",
+   "score": null,
+   "outcome": null
+  },
+  {
+   "id": "e6df0a91d730",
+   "league": "E0",
+   "kickoff": "2026-12-06T14:00:00Z",
+   "home": "Newcastle",
+   "away": "Sunderland",
+   "logged_at": "2026-11-27T05:31:57Z",
+   "probabilities": {
+    "home": 0.498,
+    "draw": 0.2616,
+    "away": 0.2404
+   },
+   "state": "pending",
+   "score": null,
+   "outcome": null
+  },
+  {
+   "id": "85cf155f7e86",
+   "league": "E0",
+   "kickoff": "2026-12-06T14:00:00Z",
+   "home": "Everton",
+   "away": "Fulham",
+   "logged_at": "2026-11-27T05:31:57Z",
+   "probabilities": {
+    "home": 0.4103,
+    "draw": 0.2896,
+    "away": 0.3002
    },
    "state": "pending",
    "score": null,
@@ -802,6 +802,6 @@
    "outcome": null
   }
  ],
- "generated_at": "2026-11-27T05:34:34+00:00",
- "log_entries": 10007
+ "generated_at": "2026-11-27T10:35:19+00:00",
+ "log_entries": 10030
 }
