@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T05:40:55+00:00",
+ "generated_at": "2026-12-03T05:34:46+00:00",
  "lists": {
   "safe": {
    "label": "Safe 10",
@@ -2807,13 +2807,13 @@
      "week_start": "2026-12-01",
      "week_end": "2026-12-07",
      "locked_at": "2026-12-01T05:42:58.718229Z",
-     "won": 0,
+     "won": 2,
      "half_won": 0,
      "push": 0,
      "half_lost": 0,
      "lost": 0,
      "void": 0,
-     "pending": 10,
+     "pending": 8,
      "picks": [
       {
        "rank": 1,
@@ -2896,8 +2896,8 @@
        "selection": "over",
        "label": "Over 2.5",
        "probability": 0.6233,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "0-4"
       },
       {
        "rank": 7,
@@ -2938,8 +2938,8 @@
        "selection": "under",
        "label": "Under 3.5",
        "probability": 0.6226,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "2-1"
       },
       {
        "rank": 10,
@@ -4192,8 +4192,8 @@
    ],
    "record": {
     "weeks": 8,
-    "picks": 80,
-    "won": 51,
+    "picks": 82,
+    "won": 53,
     "half_won": 0,
     "perfect_weeks": 0
    }
@@ -4206,13 +4206,13 @@
      "week_start": "2026-12-01",
      "week_end": "2026-12-07",
      "locked_at": "2026-12-01T05:42:58.718229Z",
-     "won": 0,
+     "won": 1,
      "half_won": 0,
      "push": 0,
      "half_lost": 0,
      "lost": 0,
      "void": 0,
-     "pending": 10,
+     "pending": 9,
      "picks": [
       {
        "rank": 1,
@@ -4323,8 +4323,8 @@
        "selection": "over",
        "label": "Over 2.5",
        "probability": 0.4985,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "2-1"
       },
       {
        "rank": 9,
@@ -5591,8 +5591,8 @@
    ],
    "record": {
     "weeks": 8,
-    "picks": 78,
-    "won": 42,
+    "picks": 79,
+    "won": 43,
     "half_won": 0,
     "perfect_weeks": 0
    }
