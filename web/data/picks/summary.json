@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-03T05:34:55+00:00",
+ "generated_at": "2026-12-04T07:21:44+00:00",
  "per_day": 10,
- "log_entries": 11203,
+ "log_entries": 11382,
  "first_logged": "2026-10-06T07:32:25.475774Z",
- "settled": 1424,
+ "settled": 1425,
  "top": {
-  "n": 374,
-  "won": 323,
-  "hit_rate": 0.8636363636363636,
-  "avg_probability": 0.8455641711229946,
+  "n": 375,
+  "won": 324,
+  "hit_rate": 0.864,
+  "avg_probability": 0.8453194666666667,
   "vs_market": {
    "n": 23,
    "ours": 0.8428478260869565,
@@ -16,10 +16,10 @@
   }
  },
  "all": {
-  "n": 1415,
-  "won": 1136,
-  "hit_rate": 0.8028268551236749,
-  "avg_probability": 0.8052488339222614,
+  "n": 1416,
+  "won": 1137,
+  "hit_rate": 0.8029661016949152,
+  "avg_probability": 0.8052125,
   "vs_market": {
    "n": 54,
    "ours": 0.8203722222222223,
@@ -45,13 +45,18 @@
    "avg_probability": 0.8175788732394365
   },
   "ou_3_5": {
-   "n": 39,
-   "won": 30,
-   "hit_rate": 0.7692307692307693,
-   "avg_probability": 0.7976153846153846
+   "n": 40,
+   "won": 31,
+   "hit_rate": 0.775,
+   "avg_probability": 0.79652
   }
  },
  "days": [
+  {
+   "day": "2026-12-03",
+   "n": 1,
+   "won": 1
+  },
   {
    "day": "2026-12-02",
    "n": 10,
@@ -196,14 +201,22 @@
    "day": "2026-10-27",
    "n": 10,
    "won": 10
-  },
-  {
-   "day": "2026-10-26",
-   "n": 10,
-   "won": 9
   }
  ],
  "recent": [
+  {
+   "match_id": "64144c387333",
+   "league": "E0",
+   "kickoff": "2026-12-03T20:00:00Z",
+   "home": "Tottenham",
+   "away": "Fulham",
+   "label": "Under 3.5",
+   "market": "ou_3_5",
+   "probability": 0.7538,
+   "state": "won",
+   "score": "1-1",
+   "logged_at": "2026-12-03T05:31:50.964223Z"
+  },
   {
    "match_id": "ee909961c067",
    "league": "SP1",
@@ -970,19 +983,6 @@
    "state": "lost",
    "score": "0-1",
    "logged_at": "2026-11-25T05:31:44.581814Z"
-  },
-  {
-   "match_id": "553a57a3a90d",
-   "league": "SC0",
-   "kickoff": "2026-11-24T20:00:00Z",
-   "home": "Rangers",
-   "away": "Aberdeen",
-   "label": "Rangers or draw",
-   "market": "double_chance",
-   "probability": 0.9002,
-   "state": "won",
-   "score": "3-2",
-   "logged_at": "2026-11-22T05:45:28.503990Z"
   }
  ]
 }
