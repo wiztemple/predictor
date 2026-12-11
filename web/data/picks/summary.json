@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-10T06:17:16+00:00",
+ "generated_at": "2026-12-11T20:20:39+00:00",
  "per_day": 10,
- "log_entries": 12743,
+ "log_entries": 12989,
  "first_logged": "2026-10-06T07:32:25.475774Z",
- "settled": 1632,
+ "settled": 1633,
  "top": {
-  "n": 435,
-  "won": 374,
-  "hit_rate": 0.8597701149425288,
-  "avg_probability": 0.8444335632183909,
+  "n": 436,
+  "won": 375,
+  "hit_rate": 0.8600917431192661,
+  "avg_probability": 0.8445057339449542,
   "vs_market": {
    "n": 29,
    "ours": 0.8366310344827588,
@@ -16,10 +16,10 @@
   }
  },
  "all": {
-  "n": 1624,
-  "won": 1300,
-  "hit_rate": 0.8004926108374384,
-  "avg_probability": 0.8050577586206896,
+  "n": 1625,
+  "won": 1301,
+  "hit_rate": 0.8006153846153846,
+  "avg_probability": 0.8051013538461539,
   "vs_market": {
    "n": 64,
    "ours": 0.8184640625,
@@ -39,10 +39,10 @@
    }
   },
   "ou_1_5": {
-   "n": 161,
-   "won": 137,
-   "hit_rate": 0.8509316770186336,
-   "avg_probability": 0.8193527950310558
+   "n": 162,
+   "won": 138,
+   "hit_rate": 0.8518518518518519,
+   "avg_probability": 0.8197018518518518
   },
   "ou_3_5": {
    "n": 47,
@@ -52,6 +52,11 @@
   }
  },
  "days": [
+  {
+   "day": "2026-12-11",
+   "n": 1,
+   "won": 1
+  },
   {
    "day": "2026-12-09",
    "n": 10,
@@ -196,14 +201,22 @@
    "day": "2026-11-03",
    "n": 9,
    "won": 6
-  },
-  {
-   "day": "2026-11-02",
-   "n": 10,
-   "won": 8
   }
  ],
  "recent": [
+  {
+   "match_id": "7665d8fa46e1",
+   "league": "T1",
+   "kickoff": "2026-12-11T17:00:00Z",
+   "home": "Corum",
+   "away": "Amedspor",
+   "label": "Over 1.5",
+   "market": "ou_1_5",
+   "probability": 0.8759,
+   "state": "won",
+   "score": "0-4",
+   "logged_at": "2026-12-09T06:10:34.650530Z"
+  },
   {
    "match_id": "e5b0921fa6eb",
    "league": "E1",
@@ -969,19 +982,6 @@
    "probability": 0.8107,
    "state": "lost",
    "score": "0-0",
-   "logged_at": "2026-12-03T05:31:50.964223Z"
-  },
-  {
-   "match_id": "167273d2098c",
-   "league": "T1",
-   "kickoff": "2026-12-04T17:00:00Z",
-   "home": "Galatasaray",
-   "away": "Rizespor",
-   "label": "Galatasaray or draw",
-   "market": "double_chance",
-   "probability": 0.9077,
-   "state": "won",
-   "score": "3-2",
    "logged_at": "2026-12-03T05:31:50.964223Z"
   }
  ]
