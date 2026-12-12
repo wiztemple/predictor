@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T20:18:49+00:00",
+ "generated_at": "2026-12-12T05:35:30+00:00",
  "lists": {
   "safe": {
    "label": "Safe 10",
@@ -3115,13 +3115,13 @@
      "week_start": "2026-12-08",
      "week_end": "2026-12-14",
      "locked_at": "2026-12-08T05:34:42.164146Z",
-     "won": 1,
+     "won": 2,
      "half_won": 0,
      "push": 0,
      "half_lost": 0,
      "lost": 0,
      "void": 0,
-     "pending": 9,
+     "pending": 8,
      "picks": [
       {
        "rank": 1,
@@ -3190,8 +3190,8 @@
        "selection": "yes",
        "label": "Both teams score",
        "probability": 0.6231,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "1-1"
       },
       {
        "rank": 6,
@@ -4654,8 +4654,8 @@
    ],
    "record": {
     "weeks": 9,
-    "picks": 91,
-    "won": 59,
+    "picks": 92,
+    "won": 60,
     "half_won": 0,
     "perfect_weeks": 0
    }
@@ -4672,9 +4672,9 @@
      "half_won": 0,
      "push": 0,
      "half_lost": 0,
-     "lost": 1,
+     "lost": 2,
      "void": 0,
-     "pending": 9,
+     "pending": 8,
      "picks": [
       {
        "rank": 1,
@@ -4785,8 +4785,8 @@
        "selection": "under",
        "label": "Under 2.5",
        "probability": 0.4982,
-       "state": "pending",
-       "score": null
+       "state": "lost",
+       "score": "2-2"
       },
       {
        "rank": 9,
@@ -6207,7 +6207,7 @@
    ],
    "record": {
     "weeks": 9,
-    "picks": 90,
+    "picks": 91,
     "won": 47,
     "half_won": 0,
     "perfect_weeks": 0
@@ -9327,13 +9327,13 @@
      "week_start": "2026-12-08",
      "week_end": "2026-12-14",
      "locked_at": "2026-12-08T05:34:42.164146Z",
-     "won": 0,
+     "won": 1,
      "half_won": 0,
      "push": 0,
      "half_lost": 0,
      "lost": 1,
      "void": 0,
-     "pending": 9,
+     "pending": 8,
      "picks": [
       {
        "rank": 1,
@@ -9402,8 +9402,8 @@
        "selection": "yes",
        "label": "Both teams score",
        "probability": 0.6357,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "2-3"
       },
       {
        "rank": 6,
@@ -10866,8 +10866,8 @@
    ],
    "record": {
     "weeks": 9,
-    "picks": 91,
-    "won": 59,
+    "picks": 92,
+    "won": 60,
     "half_won": 0,
     "perfect_weeks": 0
    }
@@ -10884,9 +10884,9 @@
      "half_won": 0,
      "push": 0,
      "half_lost": 0,
-     "lost": 2,
+     "lost": 3,
      "void": 0,
-     "pending": 8,
+     "pending": 7,
      "picks": [
       {
        "rank": 1,
@@ -10913,8 +10913,8 @@
        "selection": "away:0.25",
        "label": "Wrexham +0.25",
        "probability": 0.5875,
-       "state": "pending",
-       "score": null
+       "state": "lost",
+       "score": "1-0"
       },
       {
        "rank": 3,
@@ -12419,7 +12419,7 @@
    ],
    "record": {
     "weeks": 9,
-    "picks": 88,
+    "picks": 89,
     "won": 41,
     "half_won": 9,
     "perfect_weeks": 0
