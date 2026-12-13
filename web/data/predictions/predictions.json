@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-13T07:09:34+00:00",
+ "generated_at": "2026-12-13T10:34:56+00:00",
  "status": "preview",
  "data_through": "2026-12-12",
  "leagues": [
@@ -116,297 +116,6 @@
   }
  ],
  "predictions": [
-  {
-   "id": "9b20ac517a0e",
-   "sport": "football",
-   "league": "T1",
-   "league_name": "Süper Lig",
-   "season": "2026-27",
-   "kickoff": "2026-12-13T10:30:00Z",
-   "kickoff_tbc": false,
-   "home": "Kocaelispor",
-   "away": "Genclerbirligi",
-   "probabilities": {
-    "home": 0.5038,
-    "draw": 0.2868,
-    "away": 0.2094
-   },
-   "extras": {
-    "expected_goals": {
-     "home": 1.2,
-     "away": 0.73
-    },
-    "over_1_5": 0.6575,
-    "over_2_5": 0.3819,
-    "over_3_5": 0.1805,
-    "btts": 0.4494,
-    "top_scorelines": [
-     {
-      "home": 1,
-      "away": 0,
-      "p": 0.1516
-     },
-     {
-      "home": 1,
-      "away": 1,
-      "p": 0.1382
-     },
-     {
-      "home": 0,
-      "away": 0,
-      "p": 0.111
-     },
-     {
-      "home": 2,
-      "away": 0,
-      "p": 0.103
-     },
-     {
-      "home": 2,
-      "away": 1,
-      "p": 0.0984
-     }
-    ],
-    "margin": {
-     "cap": 6,
-     "probs": [
-      4e-05,
-      0.00032,
-      0.00229,
-      0.01153,
-      0.05175,
-      0.14351,
-      0.28675,
-      0.26851,
-      0.15528,
-      0.05648,
-      0.01831,
-      0.00424,
-      0.00099
-     ]
-    },
-    "markets": {
-     "result_btts": {
-      "1&GG": 0.1889,
-      "1&NG": 0.3149,
-      "X&GG": 0.1758,
-      "X&NG": 0.111,
-      "2&GG": 0.0846,
-      "2&NG": 0.1248
-     },
-     "result_ou25": {
-      "1&O": 0.2492,
-      "1&U": 0.2546,
-      "X&O": 0.0376,
-      "X&U": 0.2492,
-      "2&O": 0.0952,
-      "2&U": 0.1143
-     },
-     "dc_ou25": {
-      "1X&O": 0.2867,
-      "1X&U": 0.5038,
-      "12&O": 0.3443,
-      "12&U": 0.3689,
-      "X2&O": 0.1328,
-      "X2&U": 0.3634
-     },
-     "home_ou0_5": {
-      "over": 0.7642,
-      "under": 0.2358
-     },
-     "home_ou1_5": {
-      "over": 0.4019,
-      "under": 0.5981
-     },
-     "away_ou0_5": {
-      "over": 0.5742,
-      "under": 0.4258
-     },
-     "away_ou1_5": {
-      "over": 0.1927,
-      "under": 0.8073
-     },
-     "clean_sheet": {
-      "home": 0.4258,
-      "away": 0.2358
-     },
-     "win_to_nil": {
-      "home": 0.3149,
-      "away": 0.1248
-     },
-     "exact_goals": {
-      "0": 0.111,
-      "1": 0.2316,
-      "2": 0.2755,
-      "3": 0.2014,
-      "4": 0.113,
-      "5+": 0.0675
-     },
-     "odd_even": {
-      "odd": 0.4847,
-      "even": 0.5153
-     },
-     "dnb": {
-      "1": 0.7063,
-      "2": 0.2937
-     },
-     "ht_result": {
-      "1": 0.3388,
-      "X": 0.494,
-      "2": 0.1672
-     },
-     "htft": {
-      "1/1": 0.2915,
-      "1/X": 0.039,
-      "1/2": 0.0084,
-      "X/1": 0.195,
-      "X/X": 0.2088,
-      "X/2": 0.0901,
-      "2/1": 0.0174,
-      "2/X": 0.039,
-      "2/2": 0.1109
-     },
-     "ht_ou0_5": {
-      "over": 0.5821,
-      "under": 0.4179
-     },
-     "ht_ou1_5": {
-      "over": 0.2153,
-      "under": 0.7847
-     },
-     "highest_half": {
-      "1st": 0.291,
-      "2nd": 0.4053,
-      "equal": 0.3037
-     }
-    },
-    "score_grid": {
-     "max_goals": 6,
-     "cells": [
-      [
-       0.111,
-       0.0799,
-       0.0343,
-       0.0084,
-       0.0018,
-       0.0003,
-       0.0
-      ],
-      [
-       0.1516,
-       0.1382,
-       0.0535,
-       0.0156,
-       0.0029,
-       0.0004,
-       0.0001
-      ],
-      [
-       0.103,
-       0.0984,
-       0.0341,
-       0.0094,
-       0.0017,
-       0.0003,
-       0.0
-      ],
-      [
-       0.0412,
-       0.0468,
-       0.0172,
-       0.0033,
-       0.0007,
-       0.0001,
-       0.0
-      ],
-      [
-       0.0147,
-       0.014,
-       0.0052,
-       0.0013,
-       0.0002,
-       0.0,
-       0.0
-      ],
-      [
-       0.0035,
-       0.0034,
-       0.0012,
-       0.0003,
-       0.0001,
-       0.0,
-       0.0
-      ],
-      [
-       0.0007,
-       0.0007,
-       0.0002,
-       0.0001,
-       0.0,
-       0.0,
-       0.0
-      ]
-     ],
-     "other": 0.0004
-    },
-    "grid_adjusted": true,
-    "ten_min": {
-     "home": 0.0913,
-     "draw": 0.8539,
-     "away": 0.0548,
-     "no_goal": 0.8485
-    },
-    "goals_model": "dixon_coles",
-    "goals_calibrated": true,
-    "corners": {
-     "expected": {
-      "home": 5.3,
-      "away": 3.94,
-      "total": 9.24
-     },
-     "over": {
-      "7.5": 0.6874,
-      "8.5": 0.5655,
-      "9.5": 0.4425,
-      "10.5": 0.3291,
-      "11.5": 0.2329
-     }
-    }
-   },
-   "model": {
-    "name": "blend",
-    "version": "1.0"
-   },
-   "other_models": [
-    {
-     "name": "dixon_coles",
-     "version": "1.0",
-     "probabilities": {
-      "home": 0.4624,
-      "draw": 0.3192,
-      "away": 0.2184
-     }
-    },
-    {
-     "name": "elo",
-     "version": "1.0",
-     "probabilities": {
-      "home": 0.5452,
-      "draw": 0.2543,
-      "away": 0.2005
-     }
-    }
-   ],
-   "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
-   "best_pick": {
-    "market": "ou_3_5",
-    "selection": "under",
-    "label": "Under 3.5",
-    "p": 0.8195,
-    "day_rank": 32
-   }
-  },
   {
    "id": "8f4618171a5b",
    "sport": "football",
@@ -689,7 +398,7 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -797,8 +506,8 @@
       "under": 0.3003
      },
      "home_ou1_5": {
-      "over": 0.3423,
-      "under": 0.6577
+      "over": 0.3422,
+      "under": 0.6578
      },
      "away_ou0_5": {
       "over": 0.7336,
@@ -966,13 +675,13 @@
     }
    ],
    "fixture_source": "football-data-extra",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
     "label": "Under 3.5",
     "p": 0.7453,
-    "day_rank": 69
+    "day_rank": 68
    }
   },
   {
@@ -1257,13 +966,13 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
     "label": "Over 1.5",
     "p": 0.759,
-    "day_rank": 64
+    "day_rank": 63
    }
   },
   {
@@ -1548,13 +1257,13 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
     "label": "Over 1.5",
     "p": 0.7409,
-    "day_rank": 73
+    "day_rank": 72
    }
   },
   {
@@ -1839,13 +1548,13 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
     "label": "Over 1.5",
     "p": 0.7961,
-    "day_rank": 44
+    "day_rank": 43
    }
   },
   {
@@ -2130,7 +1839,7 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -2421,13 +2130,13 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
     "label": "Under 3.5",
     "p": 0.7658,
-    "day_rank": 60
+    "day_rank": 59
    }
   },
   {
@@ -2712,7 +2421,7 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -3003,13 +2712,13 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
     "label": "Eibar or draw",
     "p": 0.795,
-    "day_rank": 45
+    "day_rank": 44
    }
   },
   {
@@ -3280,13 +2989,13 @@
     }
    ],
    "fixture_source": "football-data-extra",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
     "label": "Over 1.5",
     "p": 0.8195,
-    "day_rank": 33
+    "day_rank": 32
    }
   },
   {
@@ -3571,13 +3280,13 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
     "label": "Goztep or draw",
     "p": 0.7921,
-    "day_rank": 48
+    "day_rank": 47
    }
   },
   {
@@ -3862,7 +3571,7 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -4139,13 +3848,13 @@
     }
    ],
    "fixture_source": "football-data-extra",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "x2",
     "label": "Sturm Graz or draw",
     "p": 0.7994,
-    "day_rank": 41
+    "day_rank": 40
    }
   },
   {
@@ -4416,7 +4125,7 @@
     }
    ],
    "fixture_source": "football-data-extra",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -4707,7 +4416,7 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -4998,13 +4707,13 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
     "label": "Over 1.5",
     "p": 0.8181,
-    "day_rank": 34
+    "day_rank": 33
    }
   },
   {
@@ -5275,13 +4984,13 @@
     }
    ],
    "fixture_source": "football-data-extra",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
     "label": "Over 1.5",
     "p": 0.8012,
-    "day_rank": 40
+    "day_rank": 39
    }
   },
   {
@@ -5566,7 +5275,7 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -5857,13 +5566,13 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
     "label": "Brighton or draw",
     "p": 0.7968,
-    "day_rank": 43
+    "day_rank": 42
    }
   },
   {
@@ -6148,13 +5857,13 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
     "label": "Under 3.5",
     "p": 0.7911,
-    "day_rank": 49
+    "day_rank": 48
    }
   },
   {
@@ -6439,13 +6148,13 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
     "label": "Over 1.5",
     "p": 0.7835,
-    "day_rank": 52
+    "day_rank": 51
    }
   },
   {
@@ -6730,13 +6439,13 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
     "label": "Under 3.5",
     "p": 0.8097,
-    "day_rank": 38
+    "day_rank": 37
    }
   },
   {
@@ -7021,7 +6730,7 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -7312,13 +7021,13 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
     "label": "Under 3.5",
     "p": 0.7747,
-    "day_rank": 56
+    "day_rank": 55
    }
   },
   {
@@ -7603,13 +7312,13 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
     "label": "Over 1.5",
     "p": 0.7448,
-    "day_rank": 70
+    "day_rank": 69
    }
   },
   {
@@ -7894,13 +7603,13 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
     "label": "Under 3.5",
     "p": 0.7738,
-    "day_rank": 57
+    "day_rank": 56
    }
   },
   {
@@ -8185,13 +7894,13 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
     "label": "Over 1.5",
     "p": 0.7942,
-    "day_rank": 46
+    "day_rank": 45
    }
   },
   {
@@ -8476,7 +8185,7 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -8767,7 +8476,7 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "x2",
@@ -9058,7 +8767,7 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -9349,13 +9058,13 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
     "label": "Over 1.5",
     "p": 0.7531,
-    "day_rank": 67
+    "day_rank": 66
    }
   },
   {
@@ -9418,7 +9127,7 @@
       0.04375,
       0.09961,
       0.18392,
-      0.28866,
+      0.28867,
       0.20134,
       0.10421,
       0.04373,
@@ -9640,13 +9349,13 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
     "label": "Over 1.5",
     "p": 0.744,
-    "day_rank": 71
+    "day_rank": 70
    }
   },
   {
@@ -9931,13 +9640,13 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
     "label": "Under 3.5",
     "p": 0.7677,
-    "day_rank": 58
+    "day_rank": 57
    }
   },
   {
@@ -10222,13 +9931,13 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
     "label": "Under 3.5",
     "p": 0.7436,
-    "day_rank": 72
+    "day_rank": 71
    }
   },
   {
@@ -10499,7 +10208,7 @@
     }
    ],
    "fixture_source": "football-data-extra",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -10776,13 +10485,13 @@
     }
    ],
    "fixture_source": "football-data-extra",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
     "label": "Sion or draw",
     "p": 0.7936,
-    "day_rank": 47
+    "day_rank": 46
    }
   },
   {
@@ -11067,13 +10776,13 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
     "label": "Over 1.5",
     "p": 0.8132,
-    "day_rank": 35
+    "day_rank": 34
    }
   },
   {
@@ -11344,13 +11053,13 @@
     }
    ],
    "fixture_source": "football-data-extra",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "x2",
     "label": "Dinamo Bucuresti or draw",
     "p": 0.8108,
-    "day_rank": 36
+    "day_rank": 35
    }
   },
   {
@@ -11621,7 +11330,7 @@
     }
    ],
    "fixture_source": "football-data-extra",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -11898,7 +11607,7 @@
     }
    ],
    "fixture_source": "football-data-extra",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -12175,7 +11884,7 @@
     }
    ],
    "fixture_source": "football-data-extra",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -12452,7 +12161,7 @@
     }
    ],
    "fixture_source": "football-data-extra",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -12729,13 +12438,13 @@
     }
    ],
    "fixture_source": "football-data-extra",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
     "label": "Over 1.5",
     "p": 0.7637,
-    "day_rank": 61
+    "day_rank": 60
    }
   },
   {
@@ -13006,7 +12715,7 @@
     }
    ],
    "fixture_source": "football-data-extra",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -13283,7 +12992,7 @@
     }
    ],
    "fixture_source": "football-data-extra",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -13560,13 +13269,13 @@
     }
    ],
    "fixture_source": "football-data-extra",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
     "label": "Over 1.5",
     "p": 0.7828,
-    "day_rank": 53
+    "day_rank": 52
    }
   },
   {
@@ -13837,7 +13546,7 @@
     }
    ],
    "fixture_source": "football-data-extra",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -14128,13 +13837,13 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
     "label": "Over 1.5",
     "p": 0.8108,
-    "day_rank": 37
+    "day_rank": 36
    }
   },
   {
@@ -14419,7 +14128,7 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -14710,13 +14419,13 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
     "label": "Avellino or draw",
     "p": 0.8051,
-    "day_rank": 39
+    "day_rank": 38
    }
   },
   {
@@ -15001,7 +14710,7 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -15292,7 +15001,7 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -15569,13 +15278,13 @@
     }
    ],
    "fixture_source": "football-data-extra",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
     "label": "GKS Katowice or draw",
     "p": 0.7623,
-    "day_rank": 62
+    "day_rank": 61
    }
   },
   {
@@ -15860,7 +15569,7 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -16151,13 +15860,13 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
     "label": "Under 3.5",
     "p": 0.7614,
-    "day_rank": 63
+    "day_rank": 62
    }
   },
   {
@@ -16442,7 +16151,7 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "x2",
@@ -16733,13 +16442,13 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
     "label": "Over 1.5",
     "p": 0.767,
-    "day_rank": 59
+    "day_rank": 58
    }
   },
   {
@@ -17024,13 +16733,13 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
     "label": "Sociedad or draw",
     "p": 0.78,
-    "day_rank": 55
+    "day_rank": 54
    }
   },
   {
@@ -17315,13 +17024,13 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
     "label": "Over 1.5",
     "p": 0.7892,
-    "day_rank": 50
+    "day_rank": 49
    }
   },
   {
@@ -17606,7 +17315,7 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
@@ -17897,13 +17606,13 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
     "label": "Under 3.5",
     "p": 0.7563,
-    "day_rank": 65
+    "day_rank": 64
    }
   },
   {
@@ -18188,13 +17897,13 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
     "label": "Over 1.5",
     "p": 0.7822,
-    "day_rank": 54
+    "day_rank": 53
    }
   },
   {
@@ -18479,7 +18188,7 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -18770,13 +18479,13 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
     "label": "Over 1.5",
     "p": 0.7867,
-    "day_rank": 51
+    "day_rank": 50
    }
   },
   {
@@ -19047,7 +18756,7 @@
     }
    ],
    "fixture_source": "football-data-extra",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -19338,7 +19047,7 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -19629,7 +19338,7 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -19920,13 +19629,13 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
     "label": "Over 1.5",
     "p": 0.7973,
-    "day_rank": 42
+    "day_rank": 41
    }
   },
   {
@@ -20211,13 +19920,13 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
     "label": "Under 3.5",
     "p": 0.7537,
-    "day_rank": 66
+    "day_rank": 65
    }
   },
   {
@@ -20502,7 +20211,7 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -20793,13 +20502,13 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
     "label": "Under 3.5",
     "p": 0.7527,
-    "day_rank": 68
+    "day_rank": 67
    }
   },
   {
@@ -21084,7 +20793,7 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -21375,7 +21084,7 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -21666,7 +21375,7 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "x2",
@@ -21957,7 +21666,7 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -22234,7 +21943,7 @@
     }
    ],
    "fixture_source": "football-data-extra",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
@@ -22511,7 +22220,7 @@
     }
    ],
    "fixture_source": "football-data-extra",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
@@ -22802,7 +22511,7 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -23093,7 +22802,7 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
@@ -23384,7 +23093,7 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -23675,7 +23384,7 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
@@ -23966,7 +23675,7 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
@@ -24257,7 +23966,7 @@
     }
    ],
    "fixture_source": "football-data",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -24548,7 +24257,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "x2",
@@ -24839,7 +24548,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -25130,7 +24839,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -25421,7 +25130,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -25712,7 +25421,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -26003,7 +25712,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -26294,7 +26003,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -26585,7 +26294,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -26876,7 +26585,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -27167,7 +26876,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
@@ -27458,7 +27167,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "x2",
@@ -27749,7 +27458,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
@@ -28040,7 +27749,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -28331,7 +28040,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -28622,7 +28331,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -28913,7 +28622,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -29204,7 +28913,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -29495,7 +29204,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -29786,7 +29495,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -30077,7 +29786,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -30368,7 +30077,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -30659,7 +30368,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -30950,7 +30659,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -31241,7 +30950,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
@@ -31532,7 +31241,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -31823,7 +31532,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
@@ -32114,7 +31823,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -32405,7 +32114,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
@@ -32696,7 +32405,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -32987,7 +32696,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
@@ -33278,7 +32987,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -33569,7 +33278,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -33860,7 +33569,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -34151,7 +33860,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -34442,7 +34151,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -34733,7 +34442,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -35024,7 +34733,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -35315,7 +35024,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
@@ -35606,7 +35315,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -35897,7 +35606,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -36188,7 +35897,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -36479,7 +36188,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -36770,7 +36479,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -37061,7 +36770,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -37352,7 +37061,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -37643,7 +37352,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
@@ -37934,7 +37643,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -38225,7 +37934,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -38516,7 +38225,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -38807,7 +38516,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
@@ -39098,7 +38807,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
@@ -39389,7 +39098,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "x2",
@@ -39680,7 +39389,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -39971,7 +39680,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -40262,7 +39971,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
@@ -40553,7 +40262,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
@@ -40844,7 +40553,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -41135,7 +40844,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -41426,7 +41135,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -41717,7 +41426,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "x2",
@@ -42008,7 +41717,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -42299,7 +42008,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
@@ -42590,7 +42299,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -42881,7 +42590,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -43172,7 +42881,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -43463,7 +43172,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
@@ -43754,7 +43463,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -44045,7 +43754,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -44336,7 +44045,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -44627,7 +44336,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -44918,7 +44627,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -45209,7 +44918,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -45500,7 +45209,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -45791,7 +45500,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -46082,7 +45791,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -46373,7 +46082,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -46664,7 +46373,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -46955,7 +46664,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -47246,7 +46955,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "x2",
@@ -47537,7 +47246,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
@@ -47828,7 +47537,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -48119,7 +47828,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -48410,7 +48119,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -48701,7 +48410,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -48992,7 +48701,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
@@ -49283,7 +48992,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -49574,7 +49283,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -49865,7 +49574,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -50156,7 +49865,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -50447,7 +50156,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
@@ -50738,7 +50447,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -51029,7 +50738,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
@@ -51320,7 +51029,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -51611,7 +51320,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -51902,7 +51611,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -52193,7 +51902,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -52484,7 +52193,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -52775,7 +52484,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -53066,7 +52775,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -53357,7 +53066,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
@@ -53648,7 +53357,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -53939,7 +53648,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
@@ -54230,7 +53939,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -54521,7 +54230,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -54812,7 +54521,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -55103,7 +54812,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -55394,7 +55103,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -55685,7 +55394,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -55976,7 +55685,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
@@ -56267,7 +55976,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -56558,7 +56267,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "x2",
@@ -56849,7 +56558,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -57140,7 +56849,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
@@ -57431,7 +57140,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -57722,7 +57431,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -58013,7 +57722,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -58304,7 +58013,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -58595,7 +58304,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -58886,7 +58595,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -59177,7 +58886,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -59468,7 +59177,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "x2",
@@ -59759,7 +59468,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -60050,7 +59759,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_3_5",
     "selection": "under",
@@ -60341,7 +60050,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -60632,7 +60341,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "x2",
@@ -60923,7 +60632,7 @@
     }
    ],
    "fixture_source": "espn",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -61214,7 +60923,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -61505,7 +61214,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "ou_1_5",
     "selection": "over",
@@ -61796,7 +61505,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "x2",
@@ -62087,7 +61796,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
@@ -62378,7 +62087,7 @@
     }
    ],
    "fixture_source": "fixturedownload",
-   "generated_at": "2026-12-13T07:09:34+00:00",
+   "generated_at": "2026-12-13T10:34:56+00:00",
    "best_pick": {
     "market": "double_chance",
     "selection": "1x",
