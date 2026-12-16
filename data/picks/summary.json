@@ -1,61 +1,61 @@
 {
- "generated_at": "2026-12-15T08:00:27+00:00",
+ "generated_at": "2026-12-16T07:25:44+00:00",
  "per_day": 10,
- "log_entries": 13686,
+ "log_entries": 13688,
  "first_logged": "2026-10-06T07:32:25.475774Z",
- "settled": 1793,
+ "settled": 1812,
  "top": {
-  "n": 472,
-  "won": 405,
-  "hit_rate": 0.8580508474576272,
-  "avg_probability": 0.8457362288135594,
+  "n": 476,
+  "won": 408,
+  "hit_rate": 0.8571428571428571,
+  "avg_probability": 0.8454392857142857,
   "vs_market": {
-   "n": 31,
-   "ours": 0.8374870967741936,
-   "market": 0.8384631471699899
+   "n": 32,
+   "ours": 0.83810625,
+   "market": 0.8392633005033032
   }
  },
  "all": {
-  "n": 1783,
-  "won": 1436,
-  "hit_rate": 0.8053841839596186,
-  "avg_probability": 0.8053220415030847,
+  "n": 1802,
+  "won": 1454,
+  "hit_rate": 0.806881243063263,
+  "avg_probability": 0.8052910099889011,
   "vs_market": {
-   "n": 66,
-   "ours": 0.8194166666666668,
-   "market": 0.809018280415897
+   "n": 73,
+   "ours": 0.819186301369863,
+   "market": 0.8087329825591767
   }
  },
  "by_market": {
   "double_chance": {
-   "n": 250,
-   "won": 220,
-   "hit_rate": 0.88,
-   "avg_probability": 0.874072,
+   "n": 251,
+   "won": 221,
+   "hit_rate": 0.8804780876494024,
+   "avg_probability": 0.8740051792828686,
    "vs_market": {
-    "n": 31,
-    "ours": 0.8374870967741936,
-    "market": 0.8384631471699899
+    "n": 32,
+    "ours": 0.83810625,
+    "market": 0.8392633005033032
    }
   },
   "ou_1_5": {
-   "n": 173,
-   "won": 146,
-   "hit_rate": 0.8439306358381503,
-   "avg_probability": 0.8196196531791907
+   "n": 174,
+   "won": 147,
+   "hit_rate": 0.8448275862068966,
+   "avg_probability": 0.8197701149425286
   },
   "ou_3_5": {
-   "n": 49,
-   "won": 39,
-   "hit_rate": 0.7959183673469388,
-   "avg_probability": 0.793373469387755
+   "n": 51,
+   "won": 40,
+   "hit_rate": 0.7843137254901961,
+   "avg_probability": 0.792427450980392
   }
  },
  "days": [
   {
    "day": "2026-12-14",
-   "n": 8,
-   "won": 7
+   "n": 10,
+   "won": 8
   },
   {
    "day": "2026-12-13",
@@ -64,8 +64,8 @@
   },
   {
    "day": "2026-12-12",
-   "n": 8,
-   "won": 8
+   "n": 10,
+   "won": 10
   },
   {
    "day": "2026-12-11",
@@ -270,6 +270,19 @@
    "logged_at": "2026-12-14T05:31:51.920518Z"
   },
   {
+   "match_id": "8e1bcdf4f19d",
+   "league": "POL",
+   "kickoff": "2026-12-14T18:00:00Z",
+   "home": "Piast Gliwice",
+   "away": "Zaglebie",
+   "label": "Under 3.5",
+   "market": "ou_3_5",
+   "probability": 0.766,
+   "state": "lost",
+   "score": "3-1",
+   "logged_at": "2026-12-13T07:07:19.659986Z"
+  },
+  {
    "match_id": "79b56db3c969",
    "league": "I1",
    "kickoff": "2026-12-14T17:30:00Z",
@@ -281,6 +294,19 @@
    "state": "won",
    "score": "3-0",
    "logged_at": "2026-12-14T05:31:51.920518Z"
+  },
+  {
+   "match_id": "8aa2d4c7e2bd",
+   "league": "ROU",
+   "kickoff": "2026-12-14T17:30:00Z",
+   "home": "Otelul",
+   "away": "Petrolul",
+   "label": "Under 3.5",
+   "market": "ou_3_5",
+   "probability": 0.7725,
+   "state": "won",
+   "score": "1-0",
+   "logged_at": "2026-12-11T20:11:06.102334Z"
   },
   {
    "match_id": "974e97d71c0e",
@@ -465,6 +491,19 @@
    "logged_at": "2026-12-12T05:32:01.807967Z"
   },
   {
+   "match_id": "e08c43715553",
+   "league": "SWZ",
+   "kickoff": "2026-12-12T19:30:00Z",
+   "home": "Young Boys",
+   "away": "Lausanne",
+   "label": "Young Boys or draw",
+   "market": "double_chance",
+   "probability": 0.8573,
+   "state": "won",
+   "score": "5-1",
+   "logged_at": "2026-12-12T05:32:01.807967Z"
+  },
+  {
    "match_id": "7407919ea59a",
    "league": "SP1",
    "kickoff": "2026-12-12T17:30:00Z",
@@ -476,6 +515,19 @@
    "state": "won",
    "score": "0-6",
    "logged_at": "2026-12-12T05:32:01.807967Z"
+  },
+  {
+   "match_id": "bedc9be4fed2",
+   "league": "SWZ",
+   "kickoff": "2026-12-12T17:00:00Z",
+   "home": "St. Gallen",
+   "away": "Vaduz",
+   "label": "Over 1.5",
+   "market": "ou_1_5",
+   "probability": 0.8458,
+   "state": "won",
+   "score": "1-2",
+   "logged_at": "2026-12-11T20:11:06.102334Z"
   },
   {
    "match_id": "428585479e29",
@@ -931,58 +983,6 @@
    "state": "won",
    "score": "1-4",
    "logged_at": "2026-12-08T05:34:42.164146Z"
-  },
-  {
-   "match_id": "85671ba785e5",
-   "league": "I2",
-   "kickoff": "2026-12-08T11:30:00Z",
-   "home": "Benevento",
-   "away": "Padova",
-   "label": "Benevento or draw",
-   "market": "double_chance",
-   "probability": 0.7772,
-   "state": "won",
-   "score": "3-1",
-   "logged_at": "2026-12-07T05:54:01.626552Z"
-  },
-  {
-   "match_id": "261bc9f79b82",
-   "league": "SP1",
-   "kickoff": "2026-12-07T20:00:00Z",
-   "home": "Sevilla",
-   "away": "Malaga",
-   "label": "Sevilla or draw",
-   "market": "double_chance",
-   "probability": 0.8402,
-   "state": "won",
-   "score": "6-1",
-   "logged_at": "2026-12-07T05:54:01.626552Z"
-  },
-  {
-   "match_id": "05c262e9681e",
-   "league": "SC0",
-   "kickoff": "2026-12-07T20:00:00Z",
-   "home": "Hibernian",
-   "away": "Rangers",
-   "label": "Rangers or draw",
-   "market": "double_chance",
-   "probability": 0.7779,
-   "state": "won",
-   "score": "1-2",
-   "logged_at": "2026-12-06T05:31:53.492445Z"
-  },
-  {
-   "match_id": "45cb0ddfe190",
-   "league": "F2",
-   "kickoff": "2026-12-07T19:45:00Z",
-   "home": "Rodez",
-   "away": "Reims",
-   "label": "Over 1.5",
-   "market": "ou_1_5",
-   "probability": 0.7909,
-   "state": "lost",
-   "score": "0-1",
-   "logged_at": "2026-12-06T05:31:53.492445Z"
   }
  ]
 }
