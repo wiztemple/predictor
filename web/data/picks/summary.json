@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-16T07:25:44+00:00",
+ "generated_at": "2026-12-17T05:50:42+00:00",
  "per_day": 10,
- "log_entries": 13688,
+ "log_entries": 13787,
  "first_logged": "2026-10-06T07:32:25.475774Z",
- "settled": 1812,
+ "settled": 1813,
  "top": {
-  "n": 476,
-  "won": 408,
-  "hit_rate": 0.8571428571428571,
-  "avg_probability": 0.8454392857142857,
+  "n": 477,
+  "won": 409,
+  "hit_rate": 0.8574423480083857,
+  "avg_probability": 0.8455056603773584,
   "vs_market": {
-   "n": 32,
-   "ours": 0.83810625,
-   "market": 0.8392633005033032
+   "n": 33,
+   "ours": 0.8392878787878788,
+   "market": 0.8232775131188064
   }
  },
  "all": {
-  "n": 1802,
-  "won": 1454,
-  "hit_rate": 0.806881243063263,
-  "avg_probability": 0.8052910099889011,
+  "n": 1803,
+  "won": 1455,
+  "hit_rate": 0.8069883527454242,
+  "avg_probability": 0.8053308374930671,
   "vs_market": {
-   "n": 73,
-   "ours": 0.819186301369863,
-   "market": 0.8087329825591767
+   "n": 74,
+   "ours": 0.819968918918919,
+   "market": 0.8020167573464163
   }
  },
  "by_market": {
   "double_chance": {
-   "n": 251,
-   "won": 221,
-   "hit_rate": 0.8804780876494024,
-   "avg_probability": 0.8740051792828686,
+   "n": 252,
+   "won": 222,
+   "hit_rate": 0.8809523809523809,
+   "avg_probability": 0.8740174603174603,
    "vs_market": {
-    "n": 32,
-    "ours": 0.83810625,
-    "market": 0.8392633005033032
+    "n": 33,
+    "ours": 0.8392878787878788,
+    "market": 0.8232775131188064
    }
   },
   "ou_1_5": {
@@ -52,6 +52,11 @@
   }
  },
  "days": [
+  {
+   "day": "2026-12-16",
+   "n": 1,
+   "won": 1
+  },
   {
    "day": "2026-12-14",
    "n": 10,
@@ -196,14 +201,22 @@
    "day": "2026-11-08",
    "n": 10,
    "won": 10
-  },
-  {
-   "day": "2026-11-07",
-   "n": 10,
-   "won": 10
   }
  ],
  "recent": [
+  {
+   "match_id": "e0d0f8c316d6",
+   "league": "G1",
+   "kickoff": "2026-12-16T17:00:00Z",
+   "home": "Atromitos",
+   "away": "AEK",
+   "label": "AEK or draw",
+   "market": "double_chance",
+   "probability": 0.8771,
+   "state": "won",
+   "score": "0-3",
+   "logged_at": "2026-12-15T07:56:27.418559Z"
+  },
   {
    "match_id": "215388f1e66a",
    "league": "P1",
@@ -969,19 +982,6 @@
    "probability": 0.7768,
    "state": "won",
    "score": "3-3",
-   "logged_at": "2026-12-08T05:34:42.164146Z"
-  },
-  {
-   "match_id": "def397ab5aeb",
-   "league": "I2",
-   "kickoff": "2026-12-08T14:00:00Z",
-   "home": "Vicenza",
-   "away": "Mantova",
-   "label": "Over 1.5",
-   "market": "ou_1_5",
-   "probability": 0.7994,
-   "state": "won",
-   "score": "1-4",
    "logged_at": "2026-12-08T05:34:42.164146Z"
   }
  ]
