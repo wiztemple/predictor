@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T10:43:49+00:00",
+ "generated_at": "2026-12-31T08:51:05+00:00",
  "lists": {
   "safe": {
    "label": "Safe 10",
    "description": "Our 10 likeliest bets, any market. Short prices.",
    "weeks": [
     {
-     "week_start": "2026-12-22",
-     "week_end": "2026-12-28",
-     "locked_at": "2026-12-23T05:48:36.518259Z",
+     "week_start": "2026-12-29",
+     "week_end": "2027-01-04",
+     "locked_at": "2026-12-31T08:38:51.266774Z",
      "won": 0,
      "half_won": 0,
      "push": 0,
@@ -16,6 +16,160 @@
      "lost": 0,
      "void": 0,
      "pending": 10,
+     "picks": [
+      {
+       "rank": 1,
+       "match_id": "84605ccfdac0",
+       "league": "E0",
+       "kickoff": "2027-01-02T15:00:00Z",
+       "home": "Arsenal",
+       "away": "Ipswich",
+       "market": "double_chance",
+       "selection": "1x",
+       "label": "Arsenal or draw",
+       "probability": 0.9529,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 2,
+       "match_id": "c2155d6ccf3a",
+       "league": "SP1",
+       "kickoff": "2027-01-03T15:15:00Z",
+       "home": "Real Madrid",
+       "away": "Getafe",
+       "market": "double_chance",
+       "selection": "1x",
+       "label": "Real Madrid or draw",
+       "probability": 0.9428,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 3,
+       "match_id": "7a37599cccb6",
+       "league": "I1",
+       "kickoff": "2027-01-03T11:30:00Z",
+       "home": "Inter",
+       "away": "Sassuolo",
+       "market": "double_chance",
+       "selection": "1x",
+       "label": "Inter or draw",
+       "probability": 0.9224,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 4,
+       "match_id": "456d44f53710",
+       "league": "I1",
+       "kickoff": "2027-01-03T14:00:00Z",
+       "home": "Como",
+       "away": "Lecce",
+       "market": "double_chance",
+       "selection": "1x",
+       "label": "Como or draw",
+       "probability": 0.9011,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 5,
+       "match_id": "4cddd7b0230d",
+       "league": "I1",
+       "kickoff": "2027-01-02T17:00:00Z",
+       "home": "Roma",
+       "away": "Frosinone",
+       "market": "ou_1_5",
+       "selection": "over",
+       "label": "Over 1.5",
+       "probability": 0.8912,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 6,
+       "match_id": "b7ade14fdfa5",
+       "league": "SC0",
+       "kickoff": "2027-01-02T15:00:00Z",
+       "home": "Hearts",
+       "away": "Kilmarnock",
+       "market": "double_chance",
+       "selection": "1x",
+       "label": "Hearts or draw",
+       "probability": 0.8892,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 7,
+       "match_id": "f8fa2d5bbda9",
+       "league": "SP1",
+       "kickoff": "2027-01-02T20:00:00Z",
+       "home": "Espanol",
+       "away": "Barcelona",
+       "market": "double_chance",
+       "selection": "x2",
+       "label": "Barcelona or draw",
+       "probability": 0.8889,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 8,
+       "match_id": "e90f8bf3219f",
+       "league": "P1",
+       "kickoff": "2027-01-02T20:30:00Z",
+       "home": "Sp Lisbon",
+       "away": "Santa Clara",
+       "market": "double_chance",
+       "selection": "1x",
+       "label": "Sp Lisbon or draw",
+       "probability": 0.8867,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 9,
+       "match_id": "b308f4701576",
+       "league": "E0",
+       "kickoff": "2027-01-02T15:00:00Z",
+       "home": "Liverpool",
+       "away": "Coventry",
+       "market": "double_chance",
+       "selection": "1x",
+       "label": "Liverpool or draw",
+       "probability": 0.8839,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 10,
+       "match_id": "50f2f93f5475",
+       "league": "E0",
+       "kickoff": "2027-01-03T16:30:00Z",
+       "home": "Man City",
+       "away": "Tottenham",
+       "market": "double_chance",
+       "selection": "1x",
+       "label": "Man City or draw",
+       "probability": 0.8686,
+       "state": "pending",
+       "score": null
+      }
+     ]
+    },
+    {
+     "week_start": "2026-12-22",
+     "week_end": "2026-12-28",
+     "locked_at": "2026-12-23T05:48:36.518259Z",
+     "won": 3,
+     "half_won": 0,
+     "push": 0,
+     "half_lost": 0,
+     "lost": 0,
+     "void": 0,
+     "pending": 7,
      "picks": [
       {
        "rank": 1,
@@ -28,8 +182,8 @@
        "selection": "1x",
        "label": "Porto or draw",
        "probability": 0.9409,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "3-1"
       },
       {
        "rank": 2,
@@ -70,8 +224,8 @@
        "selection": "1x",
        "label": "Club Brugge or draw",
        "probability": 0.8575,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "2-2"
       },
       {
        "rank": 5,
@@ -98,8 +252,8 @@
        "selection": "x2",
        "label": "Sp Braga or draw",
        "probability": 0.8543,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "0-2"
       },
       {
        "rank": 7,
@@ -163,13 +317,13 @@
      "week_start": "2026-12-15",
      "week_end": "2026-12-21",
      "locked_at": "2026-12-15T07:56:27.418559Z",
-     "won": 0,
+     "won": 10,
      "half_won": 0,
      "push": 0,
      "half_lost": 0,
      "lost": 0,
      "void": 0,
-     "pending": 10,
+     "pending": 0,
      "picks": [
       {
        "rank": 1,
@@ -182,8 +336,8 @@
        "selection": "1x",
        "label": "Olympiakos or draw",
        "probability": 0.9594,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "4-0"
       },
       {
        "rank": 2,
@@ -196,8 +350,8 @@
        "selection": "1x",
        "label": "Barcelona or draw",
        "probability": 0.9532,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "3-0"
       },
       {
        "rank": 3,
@@ -210,8 +364,8 @@
        "selection": "1x",
        "label": "PSV Eindhoven or draw",
        "probability": 0.9487,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "1-0"
       },
       {
        "rank": 4,
@@ -224,8 +378,8 @@
        "selection": "1x",
        "label": "Panathinaikos or draw",
        "probability": 0.9341,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "3-1"
       },
       {
        "rank": 5,
@@ -238,8 +392,8 @@
        "selection": "1x",
        "label": "Galatasaray or draw",
        "probability": 0.9338,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "1-1"
       },
       {
        "rank": 6,
@@ -252,8 +406,8 @@
        "selection": "x2",
        "label": "Benfica or draw",
        "probability": 0.9336,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "2-5"
       },
       {
        "rank": 7,
@@ -266,8 +420,8 @@
        "selection": "1x",
        "label": "Bayern Munich or draw",
        "probability": 0.9312,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "2-0"
       },
       {
        "rank": 8,
@@ -280,8 +434,8 @@
        "selection": "x2",
        "label": "Inter or draw",
        "probability": 0.9063,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "1-5"
       },
       {
        "rank": 9,
@@ -294,8 +448,8 @@
        "selection": "1x",
        "label": "Brighton or draw",
        "probability": 0.9019,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "4-0"
       },
       {
        "rank": 10,
@@ -308,8 +462,8 @@
        "selection": "over",
        "label": "Over 1.5",
        "probability": 0.8941,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "1-2"
       }
      ]
     },
@@ -1855,11 +2009,11 @@
     }
    ],
    "record": {
-    "weeks": 10,
-    "picks": 100,
-    "won": 89,
+    "weeks": 11,
+    "picks": 113,
+    "won": 102,
     "half_won": 0,
-    "perfect_weeks": 4
+    "perfect_weeks": 5
    }
   },
   "medium": {
@@ -1867,9 +2021,9 @@
    "description": "Likeliest bets priced @1.30-1.60, any market.",
    "weeks": [
     {
-     "week_start": "2026-12-22",
-     "week_end": "2026-12-28",
-     "locked_at": "2026-12-23T05:48:36.518259Z",
+     "week_start": "2026-12-29",
+     "week_end": "2027-01-04",
+     "locked_at": "2026-12-31T08:38:51.266774Z",
      "won": 0,
      "half_won": 0,
      "push": 0,
@@ -1877,6 +2031,160 @@
      "lost": 0,
      "void": 0,
      "pending": 10,
+     "picks": [
+      {
+       "rank": 1,
+       "match_id": "ae2dd134a71a",
+       "league": "SP1",
+       "kickoff": "2027-01-02T17:30:00Z",
+       "home": "Sociedad",
+       "away": "Osasuna",
+       "market": "double_chance",
+       "selection": "1x",
+       "label": "Sociedad or draw",
+       "probability": 0.7692,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 2,
+       "match_id": "d6880b3d7520",
+       "league": "E0",
+       "kickoff": "2027-01-01T20:00:00Z",
+       "home": "Leeds",
+       "away": "Everton",
+       "market": "ou_3_5",
+       "selection": "under",
+       "label": "Under 3.5",
+       "probability": 0.768,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 3,
+       "match_id": "e90f8bf3219f",
+       "league": "P1",
+       "kickoff": "2027-01-02T20:30:00Z",
+       "home": "Sp Lisbon",
+       "away": "Santa Clara",
+       "market": "ou_1_5",
+       "selection": "over",
+       "label": "Over 1.5",
+       "probability": 0.7665,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 4,
+       "match_id": "4976a7526af2",
+       "league": "SP1",
+       "kickoff": "2027-01-02T13:00:00Z",
+       "home": "Vallecano",
+       "away": "Ath Madrid",
+       "market": "ou_1_5",
+       "selection": "over",
+       "label": "Over 1.5",
+       "probability": 0.7661,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 5,
+       "match_id": "28d5e44b0b99",
+       "league": "SP1",
+       "kickoff": "2027-01-03T13:00:00Z",
+       "home": "Villarreal",
+       "away": "Sevilla",
+       "market": "double_chance",
+       "selection": "12",
+       "label": "Villarreal or Sevilla",
+       "probability": 0.7642,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 6,
+       "match_id": "129aae5e5ed8",
+       "league": "F1",
+       "kickoff": "2027-01-02T20:00:00Z",
+       "home": "Monaco",
+       "away": "Nice",
+       "market": "double_chance",
+       "selection": "12",
+       "label": "Monaco or Nice",
+       "probability": 0.7634,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 7,
+       "match_id": "9febb3b012fa",
+       "league": "F2",
+       "kickoff": "2027-01-02T18:00:00Z",
+       "home": "Dunkerque",
+       "away": "Boulogne",
+       "market": "ou_1_5",
+       "selection": "over",
+       "label": "Over 1.5",
+       "probability": 0.7633,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 8,
+       "match_id": "18a6621268e5",
+       "league": "F1",
+       "kickoff": "2027-01-03T14:00:00Z",
+       "home": "Le Mans",
+       "away": "Lyon",
+       "market": "ou_1_5",
+       "selection": "over",
+       "label": "Over 1.5",
+       "probability": 0.7627,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 9,
+       "match_id": "0445ed3bfd07",
+       "league": "F1",
+       "kickoff": "2027-01-03T19:45:00Z",
+       "home": "Lens",
+       "away": "Paris SG",
+       "market": "double_chance",
+       "selection": "12",
+       "label": "Lens or Paris SG",
+       "probability": 0.7619,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 10,
+       "match_id": "ffd7ef9b3467",
+       "league": "SP2",
+       "kickoff": "2027-01-03T13:00:00Z",
+       "home": "Cordoba",
+       "away": "Andorra",
+       "market": "double_chance",
+       "selection": "1x",
+       "label": "Cordoba or draw",
+       "probability": 0.7604,
+       "state": "pending",
+       "score": null
+      }
+     ]
+    },
+    {
+     "week_start": "2026-12-22",
+     "week_end": "2026-12-28",
+     "locked_at": "2026-12-23T05:48:36.518259Z",
+     "won": 1,
+     "half_won": 0,
+     "push": 0,
+     "half_lost": 0,
+     "lost": 1,
+     "void": 0,
+     "pending": 8,
      "picks": [
       {
        "rank": 1,
@@ -1889,8 +2197,8 @@
        "selection": "under",
        "label": "Under 3.5",
        "probability": 0.7665,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "1-1"
       },
       {
        "rank": 2,
@@ -1959,8 +2267,8 @@
        "selection": "over",
        "label": "Over 1.5",
        "probability": 0.7642,
-       "state": "pending",
-       "score": null
+       "state": "lost",
+       "score": "0-1"
       },
       {
        "rank": 7,
@@ -2024,13 +2332,13 @@
      "week_start": "2026-12-15",
      "week_end": "2026-12-21",
      "locked_at": "2026-12-15T07:56:27.418559Z",
-     "won": 1,
+     "won": 9,
      "half_won": 0,
      "push": 0,
      "half_lost": 0,
-     "lost": 0,
+     "lost": 1,
      "void": 0,
-     "pending": 9,
+     "pending": 0,
      "picks": [
       {
        "rank": 1,
@@ -2043,8 +2351,8 @@
        "selection": "12",
        "label": "Vallecano or Malaga",
        "probability": 0.769,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "3-2"
       },
       {
        "rank": 2,
@@ -2057,8 +2365,8 @@
        "selection": "over",
        "label": "Over 1.5",
        "probability": 0.7689,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "2-1"
       },
       {
        "rank": 3,
@@ -2085,8 +2393,8 @@
        "selection": "1x",
        "label": "Darmstadt or draw",
        "probability": 0.768,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "2-0"
       },
       {
        "rank": 5,
@@ -2099,8 +2407,8 @@
        "selection": "12",
        "label": "Nurnberg or Osnabruck",
        "probability": 0.7677,
-       "state": "pending",
-       "score": null
+       "state": "lost",
+       "score": "2-2"
       },
       {
        "rank": 6,
@@ -2113,8 +2421,8 @@
        "selection": "12",
        "label": "Trabzonspor or Kocaelispor",
        "probability": 0.7676,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "0-1"
       },
       {
        "rank": 7,
@@ -2127,8 +2435,8 @@
        "selection": "12",
        "label": "Augsburg or Paderborn",
        "probability": 0.7669,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "3-2"
       },
       {
        "rank": 8,
@@ -2141,8 +2449,8 @@
        "selection": "12",
        "label": "Heidenheim or Braunschweig",
        "probability": 0.7669,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "3-2"
       },
       {
        "rank": 9,
@@ -2155,8 +2463,8 @@
        "selection": "12",
        "label": "Man City or Hull",
        "probability": 0.7654,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "2-1"
       },
       {
        "rank": 10,
@@ -2169,8 +2477,8 @@
        "selection": "12",
        "label": "Telstar or Willem II",
        "probability": 0.765,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "2-0"
       }
      ]
     },
@@ -3716,9 +4024,9 @@
     }
    ],
    "record": {
-    "weeks": 10,
-    "picks": 100,
-    "won": 72,
+    "weeks": 11,
+    "picks": 111,
+    "won": 81,
     "half_won": 0,
     "perfect_weeks": 0
    }
@@ -3728,9 +4036,9 @@
    "description": "Likeliest bets priced @1.60-2.00, any market.",
    "weeks": [
     {
-     "week_start": "2026-12-22",
-     "week_end": "2026-12-28",
-     "locked_at": "2026-12-23T05:48:36.518259Z",
+     "week_start": "2026-12-29",
+     "week_end": "2027-01-04",
+     "locked_at": "2026-12-31T08:38:51.266774Z",
      "won": 0,
      "half_won": 0,
      "push": 0,
@@ -3738,6 +4046,160 @@
      "lost": 0,
      "void": 0,
      "pending": 10,
+     "picks": [
+      {
+       "rank": 1,
+       "match_id": "b35b638ddf1d",
+       "league": "F2",
+       "kickoff": "2027-01-04T19:45:00Z",
+       "home": "Reims",
+       "away": "Laval",
+       "market": "1x2",
+       "selection": "home",
+       "label": "Reims win",
+       "probability": 0.6238,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 2,
+       "match_id": "35266c0dc1bc",
+       "league": "F2",
+       "kickoff": "2027-01-02T18:00:00Z",
+       "home": "Clermont",
+       "away": "Pau FC",
+       "market": "double_chance",
+       "selection": "x2",
+       "label": "Pau FC or draw",
+       "probability": 0.6231,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 3,
+       "match_id": "f8fa2d5bbda9",
+       "league": "SP1",
+       "kickoff": "2027-01-02T20:00:00Z",
+       "home": "Espanol",
+       "away": "Barcelona",
+       "market": "ou_3_5",
+       "selection": "under",
+       "label": "Under 3.5",
+       "probability": 0.6218,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 4,
+       "match_id": "e4005c892a78",
+       "league": "SP2",
+       "kickoff": "2027-01-02T20:00:00Z",
+       "home": "Granada",
+       "away": "Almeria",
+       "market": "double_chance",
+       "selection": "x2",
+       "label": "Almeria or draw",
+       "probability": 0.6208,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 5,
+       "match_id": "ffd7ef9b3467",
+       "league": "SP2",
+       "kickoff": "2027-01-03T13:00:00Z",
+       "home": "Cordoba",
+       "away": "Andorra",
+       "market": "btts",
+       "selection": "yes",
+       "label": "Both teams score",
+       "probability": 0.6198,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 6,
+       "match_id": "87c988fe21ac",
+       "league": "SP1",
+       "kickoff": "2027-01-03T17:30:00Z",
+       "home": "Santander",
+       "away": "Ath Bilbao",
+       "market": "ou_3_5",
+       "selection": "under",
+       "label": "Under 3.5",
+       "probability": 0.619,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 7,
+       "match_id": "f109545f6293",
+       "league": "SP1",
+       "kickoff": "2027-01-02T15:15:00Z",
+       "home": "Levante",
+       "away": "Valencia",
+       "market": "double_chance",
+       "selection": "x2",
+       "label": "Valencia or draw",
+       "probability": 0.6188,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 8,
+       "match_id": "de0a32a951ac",
+       "league": "E0",
+       "kickoff": "2027-01-03T14:00:00Z",
+       "home": "Chelsea",
+       "away": "Newcastle",
+       "market": "ou_3_5",
+       "selection": "under",
+       "label": "Under 3.5",
+       "probability": 0.6183,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 9,
+       "match_id": "e520a93fb80c",
+       "league": "E1",
+       "kickoff": "2027-01-01T15:00:00Z",
+       "home": "Norwich",
+       "away": "Lincoln",
+       "market": "1x2",
+       "selection": "home",
+       "label": "Norwich win",
+       "probability": 0.6181,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 10,
+       "match_id": "47507e972985",
+       "league": "F2",
+       "kickoff": "2027-01-02T18:00:00Z",
+       "home": "Grenoble",
+       "away": "Sochaux",
+       "market": "double_chance",
+       "selection": "x2",
+       "label": "Sochaux or draw",
+       "probability": 0.6175,
+       "state": "pending",
+       "score": null
+      }
+     ]
+    },
+    {
+     "week_start": "2026-12-22",
+     "week_end": "2026-12-28",
+     "locked_at": "2026-12-23T05:48:36.518259Z",
+     "won": 1,
+     "half_won": 0,
+     "push": 0,
+     "half_lost": 0,
+     "lost": 0,
+     "void": 0,
+     "pending": 9,
      "picks": [
       {
        "rank": 1,
@@ -3820,8 +4282,8 @@
        "selection": "over",
        "label": "Over 2.5",
        "probability": 0.6193,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "2-2"
       },
       {
        "rank": 7,
@@ -3885,13 +4347,13 @@
      "week_start": "2026-12-15",
      "week_end": "2026-12-21",
      "locked_at": "2026-12-15T07:56:27.418559Z",
-     "won": 0,
+     "won": 6,
      "half_won": 0,
      "push": 0,
      "half_lost": 0,
-     "lost": 0,
+     "lost": 4,
      "void": 0,
-     "pending": 10,
+     "pending": 0,
      "picks": [
       {
        "rank": 1,
@@ -3904,8 +4366,8 @@
        "selection": "home",
        "label": "Leverkusen win",
        "probability": 0.625,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "4-1"
       },
       {
        "rank": 2,
@@ -3918,8 +4380,8 @@
        "selection": "1x",
        "label": "Standard or draw",
        "probability": 0.6246,
-       "state": "pending",
-       "score": null
+       "state": "lost",
+       "score": "0-2"
       },
       {
        "rank": 3,
@@ -3932,8 +4394,8 @@
        "selection": "home",
        "label": "Trabzonspor win",
        "probability": 0.6239,
-       "state": "pending",
-       "score": null
+       "state": "lost",
+       "score": "0-1"
       },
       {
        "rank": 4,
@@ -3946,8 +4408,8 @@
        "selection": "x2",
        "label": "Gil Vicente or draw",
        "probability": 0.6235,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "0-1"
       },
       {
        "rank": 5,
@@ -3960,8 +4422,8 @@
        "selection": "under",
        "label": "Under 3.5",
        "probability": 0.6233,
-       "state": "pending",
-       "score": null
+       "state": "lost",
+       "score": "4-0"
       },
       {
        "rank": 6,
@@ -3974,8 +4436,8 @@
        "selection": "yes",
        "label": "Both teams score",
        "probability": 0.6228,
-       "state": "pending",
-       "score": null
+       "state": "lost",
+       "score": "0-0"
       },
       {
        "rank": 7,
@@ -3988,8 +4450,8 @@
        "selection": "home",
        "label": "Vallecano win",
        "probability": 0.6226,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "3-2"
       },
       {
        "rank": 8,
@@ -4002,8 +4464,8 @@
        "selection": "x2",
        "label": "Moreirense or draw",
        "probability": 0.6224,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "1-1"
       },
       {
        "rank": 9,
@@ -4016,8 +4478,8 @@
        "selection": "1x",
        "label": "Watford or draw",
        "probability": 0.6223,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "3-2"
       },
       {
        "rank": 10,
@@ -4030,8 +4492,8 @@
        "selection": "over",
        "label": "Over 2.5",
        "probability": 0.6222,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "3-4"
       }
      ]
     },
@@ -5577,9 +6039,9 @@
     }
    ],
    "record": {
-    "weeks": 10,
-    "picks": 100,
-    "won": 65,
+    "weeks": 11,
+    "picks": 111,
+    "won": 72,
     "half_won": 0,
     "perfect_weeks": 0
    }
@@ -5589,9 +6051,9 @@
    "description": "Likeliest bets priced @2.00-3.00, any market.",
    "weeks": [
     {
-     "week_start": "2026-12-22",
-     "week_end": "2026-12-28",
-     "locked_at": "2026-12-23T05:48:36.518259Z",
+     "week_start": "2026-12-29",
+     "week_end": "2027-01-04",
+     "locked_at": "2026-12-31T08:38:51.266774Z",
      "won": 0,
      "half_won": 0,
      "push": 0,
@@ -5599,6 +6061,160 @@
      "lost": 0,
      "void": 0,
      "pending": 10,
+     "picks": [
+      {
+       "rank": 1,
+       "match_id": "a0f1c62ff447",
+       "league": "I1",
+       "kickoff": "2027-01-03T14:00:00Z",
+       "home": "Udinese",
+       "away": "Atalanta",
+       "market": "double_chance",
+       "selection": "1x",
+       "label": "Udinese or draw",
+       "probability": 0.4999,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 2,
+       "match_id": "8c3a5c49dfd3",
+       "league": "SP2",
+       "kickoff": "2027-01-02T13:00:00Z",
+       "home": "Eibar",
+       "away": "Sociedad B",
+       "market": "btts",
+       "selection": "yes",
+       "label": "Both teams score",
+       "probability": 0.4995,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 3,
+       "match_id": "4976a7526af2",
+       "league": "SP1",
+       "kickoff": "2027-01-02T13:00:00Z",
+       "home": "Vallecano",
+       "away": "Ath Madrid",
+       "market": "1x2",
+       "selection": "away",
+       "label": "Ath Madrid win",
+       "probability": 0.4986,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 4,
+       "match_id": "2aed779eb848",
+       "league": "E1",
+       "kickoff": "2027-01-01T12:30:00Z",
+       "home": "Millwall",
+       "away": "Wolves",
+       "market": "ou_2_5",
+       "selection": "under",
+       "label": "Under 2.5",
+       "probability": 0.4974,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 5,
+       "match_id": "d6880b3d7520",
+       "league": "E0",
+       "kickoff": "2027-01-01T20:00:00Z",
+       "home": "Leeds",
+       "away": "Everton",
+       "market": "btts",
+       "selection": "yes",
+       "label": "Both teams score",
+       "probability": 0.4972,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 6,
+       "match_id": "84605ccfdac0",
+       "league": "E0",
+       "kickoff": "2027-01-02T15:00:00Z",
+       "home": "Arsenal",
+       "away": "Ipswich",
+       "market": "btts",
+       "selection": "yes",
+       "label": "Both teams score",
+       "probability": 0.4972,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 7,
+       "match_id": "b2c7d0d956be",
+       "league": "SC0",
+       "kickoff": "2027-01-02T15:00:00Z",
+       "home": "Falkirk",
+       "away": "Hibernian",
+       "market": "ou_2_5",
+       "selection": "under",
+       "label": "Under 2.5",
+       "probability": 0.497,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 8,
+       "match_id": "c2155d6ccf3a",
+       "league": "SP1",
+       "kickoff": "2027-01-03T15:15:00Z",
+       "home": "Real Madrid",
+       "away": "Getafe",
+       "market": "ou_2_5",
+       "selection": "over",
+       "label": "Over 2.5",
+       "probability": 0.497,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 9,
+       "match_id": "0a42a2243d5a",
+       "league": "E1",
+       "kickoff": "2027-01-01T15:00:00Z",
+       "home": "Birmingham",
+       "away": "Portsmouth",
+       "market": "btts",
+       "selection": "no",
+       "label": "Not both score",
+       "probability": 0.4968,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 10,
+       "match_id": "464249c9c612",
+       "league": "F1",
+       "kickoff": "2027-01-02T20:00:00Z",
+       "home": "Lorient",
+       "away": "Auxerre",
+       "market": "btts",
+       "selection": "yes",
+       "label": "Both teams score",
+       "probability": 0.4968,
+       "state": "pending",
+       "score": null
+      }
+     ]
+    },
+    {
+     "week_start": "2026-12-22",
+     "week_end": "2026-12-28",
+     "locked_at": "2026-12-23T05:48:36.518259Z",
+     "won": 2,
+     "half_won": 0,
+     "push": 0,
+     "half_lost": 0,
+     "lost": 0,
+     "void": 0,
+     "pending": 8,
      "picks": [
       {
        "rank": 1,
@@ -5653,8 +6269,8 @@
        "selection": "yes",
        "label": "Both teams score",
        "probability": 0.4975,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "1-1"
       },
       {
        "rank": 5,
@@ -5667,8 +6283,8 @@
        "selection": "no",
        "label": "Not both score",
        "probability": 0.4974,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "4-0"
       },
       {
        "rank": 6,
@@ -5746,13 +6362,13 @@
      "week_start": "2026-12-15",
      "week_end": "2026-12-21",
      "locked_at": "2026-12-15T07:56:27.418559Z",
-     "won": 0,
+     "won": 6,
      "half_won": 0,
      "push": 0,
      "half_lost": 0,
-     "lost": 0,
+     "lost": 4,
      "void": 0,
-     "pending": 10,
+     "pending": 0,
      "picks": [
       {
        "rank": 1,
@@ -5765,8 +6381,8 @@
        "selection": "yes",
        "label": "Both teams score",
        "probability": 0.4999,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "1-1"
       },
       {
        "rank": 2,
@@ -5779,8 +6395,8 @@
        "selection": "yes",
        "label": "Both teams score",
        "probability": 0.4998,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "3-4"
       },
       {
        "rank": 3,
@@ -5793,8 +6409,8 @@
        "selection": "under",
        "label": "Under 2.5",
        "probability": 0.4997,
-       "state": "pending",
-       "score": null
+       "state": "lost",
+       "score": "2-2"
       },
       {
        "rank": 4,
@@ -5807,8 +6423,8 @@
        "selection": "over",
        "label": "Over 2.5",
        "probability": 0.4993,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "2-2"
       },
       {
        "rank": 5,
@@ -5821,8 +6437,8 @@
        "selection": "under",
        "label": "Under 2.5",
        "probability": 0.4993,
-       "state": "pending",
-       "score": null
+       "state": "lost",
+       "score": "1-3"
       },
       {
        "rank": 6,
@@ -5835,8 +6451,8 @@
        "selection": "x2",
        "label": "Lincoln or draw",
        "probability": 0.4991,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "1-1"
       },
       {
        "rank": 7,
@@ -5849,8 +6465,8 @@
        "selection": "under",
        "label": "Under 2.5",
        "probability": 0.4991,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "1-0"
       },
       {
        "rank": 8,
@@ -5863,8 +6479,8 @@
        "selection": "over",
        "label": "Over 2.5",
        "probability": 0.4987,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "1-4"
       },
       {
        "rank": 9,
@@ -5877,8 +6493,8 @@
        "selection": "yes",
        "label": "Both teams score",
        "probability": 0.4987,
-       "state": "pending",
-       "score": null
+       "state": "lost",
+       "score": "3-0"
       },
       {
        "rank": 10,
@@ -5891,8 +6507,8 @@
        "selection": "yes",
        "label": "Both teams score",
        "probability": 0.4979,
-       "state": "pending",
-       "score": null
+       "state": "lost",
+       "score": "5-0"
       }
      ]
     },
@@ -7438,9 +8054,9 @@
     }
    ],
    "record": {
-    "weeks": 10,
-    "picks": 99,
-    "won": 52,
+    "weeks": 11,
+    "picks": 111,
+    "won": 60,
     "half_won": 0,
     "perfect_weeks": 0
    }
@@ -7450,9 +8066,9 @@
    "description": "The 10 likeliest straight wins, home or away.",
    "weeks": [
     {
-     "week_start": "2026-12-22",
-     "week_end": "2026-12-28",
-     "locked_at": "2026-12-23T05:48:36.518259Z",
+     "week_start": "2026-12-29",
+     "week_end": "2027-01-04",
+     "locked_at": "2026-12-31T08:38:51.266774Z",
      "won": 0,
      "half_won": 0,
      "push": 0,
@@ -7460,6 +8076,160 @@
      "lost": 0,
      "void": 0,
      "pending": 10,
+     "picks": [
+      {
+       "rank": 1,
+       "match_id": "84605ccfdac0",
+       "league": "E0",
+       "kickoff": "2027-01-02T15:00:00Z",
+       "home": "Arsenal",
+       "away": "Ipswich",
+       "market": "1x2",
+       "selection": "home",
+       "label": "Arsenal win",
+       "probability": 0.8483,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 2,
+       "match_id": "7a37599cccb6",
+       "league": "I1",
+       "kickoff": "2027-01-03T11:30:00Z",
+       "home": "Inter",
+       "away": "Sassuolo",
+       "market": "1x2",
+       "selection": "home",
+       "label": "Inter win",
+       "probability": 0.7996,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 3,
+       "match_id": "c2155d6ccf3a",
+       "league": "SP1",
+       "kickoff": "2027-01-03T15:15:00Z",
+       "home": "Real Madrid",
+       "away": "Getafe",
+       "market": "1x2",
+       "selection": "home",
+       "label": "Real Madrid win",
+       "probability": 0.797,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 4,
+       "match_id": "b7ade14fdfa5",
+       "league": "SC0",
+       "kickoff": "2027-01-02T15:00:00Z",
+       "home": "Hearts",
+       "away": "Kilmarnock",
+       "market": "1x2",
+       "selection": "home",
+       "label": "Hearts win",
+       "probability": 0.7347,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 5,
+       "match_id": "e90f8bf3219f",
+       "league": "P1",
+       "kickoff": "2027-01-02T20:30:00Z",
+       "home": "Sp Lisbon",
+       "away": "Santa Clara",
+       "market": "1x2",
+       "selection": "home",
+       "label": "Sp Lisbon win",
+       "probability": 0.7151,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 6,
+       "match_id": "456d44f53710",
+       "league": "I1",
+       "kickoff": "2027-01-03T14:00:00Z",
+       "home": "Como",
+       "away": "Lecce",
+       "market": "1x2",
+       "selection": "home",
+       "label": "Como win",
+       "probability": 0.7151,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 7,
+       "match_id": "f8fa2d5bbda9",
+       "league": "SP1",
+       "kickoff": "2027-01-02T20:00:00Z",
+       "home": "Espanol",
+       "away": "Barcelona",
+       "market": "1x2",
+       "selection": "away",
+       "label": "Barcelona win",
+       "probability": 0.7065,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 8,
+       "match_id": "b308f4701576",
+       "league": "E0",
+       "kickoff": "2027-01-02T15:00:00Z",
+       "home": "Liverpool",
+       "away": "Coventry",
+       "market": "1x2",
+       "selection": "home",
+       "label": "Liverpool win",
+       "probability": 0.7043,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 9,
+       "match_id": "50f2f93f5475",
+       "league": "E0",
+       "kickoff": "2027-01-03T16:30:00Z",
+       "home": "Man City",
+       "away": "Tottenham",
+       "market": "1x2",
+       "selection": "home",
+       "label": "Man City win",
+       "probability": 0.6699,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 10,
+       "match_id": "4cddd7b0230d",
+       "league": "I1",
+       "kickoff": "2027-01-02T17:00:00Z",
+       "home": "Roma",
+       "away": "Frosinone",
+       "market": "1x2",
+       "selection": "home",
+       "label": "Roma win",
+       "probability": 0.6599,
+       "state": "pending",
+       "score": null
+      }
+     ]
+    },
+    {
+     "week_start": "2026-12-22",
+     "week_end": "2026-12-28",
+     "locked_at": "2026-12-23T05:48:36.518259Z",
+     "won": 3,
+     "half_won": 0,
+     "push": 0,
+     "half_lost": 0,
+     "lost": 1,
+     "void": 0,
+     "pending": 6,
      "picks": [
       {
        "rank": 1,
@@ -7472,8 +8242,8 @@
        "selection": "home",
        "label": "Porto win",
        "probability": 0.8263,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "3-1"
       },
       {
        "rank": 2,
@@ -7500,8 +8270,8 @@
        "selection": "home",
        "label": "Club Brugge win",
        "probability": 0.6736,
-       "state": "pending",
-       "score": null
+       "state": "lost",
+       "score": "2-2"
       },
       {
        "rank": 4,
@@ -7528,8 +8298,8 @@
        "selection": "away",
        "label": "Sp Braga win",
        "probability": 0.6584,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "0-2"
       },
       {
        "rank": 6,
@@ -7584,8 +8354,8 @@
        "selection": "away",
        "label": "St. Gilloise win",
        "probability": 0.6085,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "0-3"
       },
       {
        "rank": 10,
@@ -7607,13 +8377,13 @@
      "week_start": "2026-12-15",
      "week_end": "2026-12-21",
      "locked_at": "2026-12-15T07:56:27.418559Z",
-     "won": 0,
+     "won": 9,
      "half_won": 0,
      "push": 0,
      "half_lost": 0,
-     "lost": 0,
+     "lost": 1,
      "void": 0,
-     "pending": 10,
+     "pending": 0,
      "picks": [
       {
        "rank": 1,
@@ -7626,8 +8396,8 @@
        "selection": "home",
        "label": "Barcelona win",
        "probability": 0.8606,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "3-0"
       },
       {
        "rank": 2,
@@ -7640,8 +8410,8 @@
        "selection": "home",
        "label": "PSV Eindhoven win",
        "probability": 0.8508,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "1-0"
       },
       {
        "rank": 3,
@@ -7654,8 +8424,8 @@
        "selection": "home",
        "label": "Olympiakos win",
        "probability": 0.8226,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "4-0"
       },
       {
        "rank": 4,
@@ -7668,8 +8438,8 @@
        "selection": "away",
        "label": "Benfica win",
        "probability": 0.8157,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "2-5"
       },
       {
        "rank": 5,
@@ -7682,8 +8452,8 @@
        "selection": "home",
        "label": "Bayern Munich win",
        "probability": 0.8114,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "2-0"
       },
       {
        "rank": 6,
@@ -7696,8 +8466,8 @@
        "selection": "home",
        "label": "Galatasaray win",
        "probability": 0.8093,
-       "state": "pending",
-       "score": null
+       "state": "lost",
+       "score": "1-1"
       },
       {
        "rank": 7,
@@ -7710,8 +8480,8 @@
        "selection": "home",
        "label": "Panathinaikos win",
        "probability": 0.7753,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "3-1"
       },
       {
        "rank": 8,
@@ -7724,8 +8494,8 @@
        "selection": "away",
        "label": "Inter win",
        "probability": 0.7531,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "1-5"
       },
       {
        "rank": 9,
@@ -7738,8 +8508,8 @@
        "selection": "home",
        "label": "Brighton win",
        "probability": 0.7349,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "4-0"
       },
       {
        "rank": 10,
@@ -7752,8 +8522,8 @@
        "selection": "home",
        "label": "Arsenal win",
        "probability": 0.699,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "3-2"
       }
      ]
     },
@@ -9299,9 +10069,9 @@
     }
    ],
    "record": {
-    "weeks": 10,
-    "picks": 100,
-    "won": 83,
+    "weeks": 11,
+    "picks": 114,
+    "won": 95,
     "half_won": 0,
     "perfect_weeks": 0
    }
@@ -9311,9 +10081,9 @@
    "description": "The 10 likeliest matches to have 3 or more goals.",
    "weeks": [
     {
-     "week_start": "2026-12-22",
-     "week_end": "2026-12-28",
-     "locked_at": "2026-12-23T05:48:36.518259Z",
+     "week_start": "2026-12-29",
+     "week_end": "2027-01-04",
+     "locked_at": "2026-12-31T08:38:51.266774Z",
      "won": 0,
      "half_won": 0,
      "push": 0,
@@ -9321,6 +10091,160 @@
      "lost": 0,
      "void": 0,
      "pending": 10,
+     "picks": [
+      {
+       "rank": 1,
+       "match_id": "4cddd7b0230d",
+       "league": "I1",
+       "kickoff": "2027-01-02T17:00:00Z",
+       "home": "Roma",
+       "away": "Frosinone",
+       "market": "ou_2_5",
+       "selection": "over",
+       "label": "Over 2.5",
+       "probability": 0.7389,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 2,
+       "match_id": "7a37599cccb6",
+       "league": "I1",
+       "kickoff": "2027-01-03T11:30:00Z",
+       "home": "Inter",
+       "away": "Sassuolo",
+       "market": "ou_2_5",
+       "selection": "over",
+       "label": "Over 2.5",
+       "probability": 0.7295,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 3,
+       "match_id": "00ac229353d1",
+       "league": "E1",
+       "kickoff": "2027-01-01T15:00:00Z",
+       "home": "Southampton",
+       "away": "Cardiff",
+       "market": "ou_2_5",
+       "selection": "over",
+       "label": "Over 2.5",
+       "probability": 0.6821,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 4,
+       "match_id": "b7ade14fdfa5",
+       "league": "SC0",
+       "kickoff": "2027-01-02T15:00:00Z",
+       "home": "Hearts",
+       "away": "Kilmarnock",
+       "market": "ou_2_5",
+       "selection": "over",
+       "label": "Over 2.5",
+       "probability": 0.6763,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 5,
+       "match_id": "84605ccfdac0",
+       "league": "E0",
+       "kickoff": "2027-01-02T15:00:00Z",
+       "home": "Arsenal",
+       "away": "Ipswich",
+       "market": "ou_2_5",
+       "selection": "over",
+       "label": "Over 2.5",
+       "probability": 0.6366,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 6,
+       "match_id": "b308f4701576",
+       "league": "E0",
+       "kickoff": "2027-01-02T15:00:00Z",
+       "home": "Liverpool",
+       "away": "Coventry",
+       "market": "ou_2_5",
+       "selection": "over",
+       "label": "Over 2.5",
+       "probability": 0.6336,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 7,
+       "match_id": "ffd7ef9b3467",
+       "league": "SP2",
+       "kickoff": "2027-01-03T13:00:00Z",
+       "home": "Cordoba",
+       "away": "Andorra",
+       "market": "ou_2_5",
+       "selection": "over",
+       "label": "Over 2.5",
+       "probability": 0.6321,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 8,
+       "match_id": "3ec6818f12b5",
+       "league": "E0",
+       "kickoff": "2027-01-02T15:00:00Z",
+       "home": "Brentford",
+       "away": "Crystal Palace",
+       "market": "ou_2_5",
+       "selection": "over",
+       "label": "Over 2.5",
+       "probability": 0.6143,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 9,
+       "match_id": "de0a32a951ac",
+       "league": "E0",
+       "kickoff": "2027-01-03T14:00:00Z",
+       "home": "Chelsea",
+       "away": "Newcastle",
+       "market": "ou_2_5",
+       "selection": "over",
+       "label": "Over 2.5",
+       "probability": 0.6073,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 10,
+       "match_id": "87c988fe21ac",
+       "league": "SP1",
+       "kickoff": "2027-01-03T17:30:00Z",
+       "home": "Santander",
+       "away": "Ath Bilbao",
+       "market": "ou_2_5",
+       "selection": "over",
+       "label": "Over 2.5",
+       "probability": 0.6066,
+       "state": "pending",
+       "score": null
+      }
+     ]
+    },
+    {
+     "week_start": "2026-12-22",
+     "week_end": "2026-12-28",
+     "locked_at": "2026-12-23T05:48:36.518259Z",
+     "won": 1,
+     "half_won": 0,
+     "push": 0,
+     "half_lost": 0,
+     "lost": 1,
+     "void": 0,
+     "pending": 8,
      "picks": [
       {
        "rank": 1,
@@ -9375,8 +10299,8 @@
        "selection": "over",
        "label": "Over 2.5",
        "probability": 0.6193,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "2-2"
       },
       {
        "rank": 5,
@@ -9459,8 +10383,8 @@
        "selection": "over",
        "label": "Over 2.5",
        "probability": 0.5924,
-       "state": "pending",
-       "score": null
+       "state": "lost",
+       "score": "0-2"
       }
      ]
     },
@@ -9468,13 +10392,13 @@
      "week_start": "2026-12-15",
      "week_end": "2026-12-21",
      "locked_at": "2026-12-15T07:56:27.418559Z",
-     "won": 0,
+     "won": 6,
      "half_won": 0,
      "push": 0,
      "half_lost": 0,
-     "lost": 0,
+     "lost": 4,
      "void": 0,
-     "pending": 10,
+     "pending": 0,
      "picks": [
       {
        "rank": 1,
@@ -9487,8 +10411,8 @@
        "selection": "over",
        "label": "Over 2.5",
        "probability": 0.7951,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "3-0"
       },
       {
        "rank": 2,
@@ -9501,8 +10425,8 @@
        "selection": "over",
        "label": "Over 2.5",
        "probability": 0.7373,
-       "state": "pending",
-       "score": null
+       "state": "lost",
+       "score": "1-0"
       },
       {
        "rank": 3,
@@ -9515,8 +10439,8 @@
        "selection": "over",
        "label": "Over 2.5",
        "probability": 0.7356,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "1-2"
       },
       {
        "rank": 4,
@@ -9529,8 +10453,8 @@
        "selection": "over",
        "label": "Over 2.5",
        "probability": 0.7205,
-       "state": "pending",
-       "score": null
+       "state": "lost",
+       "score": "2-0"
       },
       {
        "rank": 5,
@@ -9543,8 +10467,8 @@
        "selection": "over",
        "label": "Over 2.5",
        "probability": 0.6812,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "4-1"
       },
       {
        "rank": 6,
@@ -9557,8 +10481,8 @@
        "selection": "over",
        "label": "Over 2.5",
        "probability": 0.6619,
-       "state": "pending",
-       "score": null
+       "state": "lost",
+       "score": "1-1"
       },
       {
        "rank": 7,
@@ -9571,8 +10495,8 @@
        "selection": "over",
        "label": "Over 2.5",
        "probability": 0.6611,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "2-6"
       },
       {
        "rank": 8,
@@ -9585,8 +10509,8 @@
        "selection": "over",
        "label": "Over 2.5",
        "probability": 0.6534,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "4-0"
       },
       {
        "rank": 9,
@@ -9599,8 +10523,8 @@
        "selection": "over",
        "label": "Over 2.5",
        "probability": 0.6429,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "2-5"
       },
       {
        "rank": 10,
@@ -9613,8 +10537,8 @@
        "selection": "over",
        "label": "Over 2.5",
        "probability": 0.641,
-       "state": "pending",
-       "score": null
+       "state": "lost",
+       "score": "0-2"
       }
      ]
     },
@@ -11160,9 +12084,9 @@
     }
    ],
    "record": {
-    "weeks": 10,
-    "picks": 100,
-    "won": 71,
+    "weeks": 11,
+    "picks": 112,
+    "won": 78,
     "half_won": 0,
     "perfect_weeks": 0
    }
@@ -11171,6 +12095,160 @@
    "label": "GG 10",
    "description": "The 10 likeliest matches for both teams to score.",
    "weeks": [
+    {
+     "week_start": "2026-12-29",
+     "week_end": "2027-01-04",
+     "locked_at": "2026-12-31T08:38:51.266774Z",
+     "won": 0,
+     "half_won": 0,
+     "push": 0,
+     "half_lost": 0,
+     "lost": 0,
+     "void": 0,
+     "pending": 10,
+     "picks": [
+      {
+       "rank": 1,
+       "match_id": "4cddd7b0230d",
+       "league": "I1",
+       "kickoff": "2027-01-02T17:00:00Z",
+       "home": "Roma",
+       "away": "Frosinone",
+       "market": "btts",
+       "selection": "yes",
+       "label": "Both teams score",
+       "probability": 0.6626,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 2,
+       "match_id": "00ac229353d1",
+       "league": "E1",
+       "kickoff": "2027-01-01T15:00:00Z",
+       "home": "Southampton",
+       "away": "Cardiff",
+       "market": "btts",
+       "selection": "yes",
+       "label": "Both teams score",
+       "probability": 0.628,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 3,
+       "match_id": "ffd7ef9b3467",
+       "league": "SP2",
+       "kickoff": "2027-01-03T13:00:00Z",
+       "home": "Cordoba",
+       "away": "Andorra",
+       "market": "btts",
+       "selection": "yes",
+       "label": "Both teams score",
+       "probability": 0.6198,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 4,
+       "match_id": "de0a32a951ac",
+       "league": "E0",
+       "kickoff": "2027-01-03T14:00:00Z",
+       "home": "Chelsea",
+       "away": "Newcastle",
+       "market": "btts",
+       "selection": "yes",
+       "label": "Both teams score",
+       "probability": 0.6171,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 5,
+       "match_id": "87c988fe21ac",
+       "league": "SP1",
+       "kickoff": "2027-01-03T17:30:00Z",
+       "home": "Santander",
+       "away": "Ath Bilbao",
+       "market": "btts",
+       "selection": "yes",
+       "label": "Both teams score",
+       "probability": 0.6085,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 6,
+       "match_id": "7a37599cccb6",
+       "league": "I1",
+       "kickoff": "2027-01-03T11:30:00Z",
+       "home": "Inter",
+       "away": "Sassuolo",
+       "market": "btts",
+       "selection": "yes",
+       "label": "Both teams score",
+       "probability": 0.6084,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 7,
+       "match_id": "85d7a664d8be",
+       "league": "F1",
+       "kickoff": "2027-01-02T16:00:00Z",
+       "home": "Brest",
+       "away": "Marseille",
+       "market": "btts",
+       "selection": "yes",
+       "label": "Both teams score",
+       "probability": 0.6046,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 8,
+       "match_id": "e859093f6c8e",
+       "league": "SC0",
+       "kickoff": "2027-01-03T12:00:00Z",
+       "home": "Rangers",
+       "away": "Celtic",
+       "market": "btts",
+       "selection": "yes",
+       "label": "Both teams score",
+       "probability": 0.5982,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 9,
+       "match_id": "946f52c115c8",
+       "league": "E1",
+       "kickoff": "2027-01-01T15:00:00Z",
+       "home": "Wrexham",
+       "away": "Bolton",
+       "market": "btts",
+       "selection": "yes",
+       "label": "Both teams score",
+       "probability": 0.5923,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 10,
+       "match_id": "6d2af3e34e04",
+       "league": "E0",
+       "kickoff": "2027-01-02T17:30:00Z",
+       "home": "Bournemouth",
+       "away": "Aston Villa",
+       "market": "btts",
+       "selection": "yes",
+       "label": "Both teams score",
+       "probability": 0.5914,
+       "state": "pending",
+       "score": null
+      }
+     ]
+    },
     {
      "week_start": "2026-12-22",
      "week_end": "2026-12-28",
@@ -11329,13 +12407,13 @@
      "week_start": "2026-12-15",
      "week_end": "2026-12-21",
      "locked_at": "2026-12-15T07:56:27.418559Z",
-     "won": 0,
+     "won": 7,
      "half_won": 0,
      "push": 0,
      "half_lost": 0,
-     "lost": 0,
+     "lost": 3,
      "void": 0,
-     "pending": 10,
+     "pending": 0,
      "picks": [
       {
        "rank": 1,
@@ -11348,8 +12426,8 @@
        "selection": "yes",
        "label": "Both teams score",
        "probability": 0.7021,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "1-2"
       },
       {
        "rank": 2,
@@ -11362,8 +12440,8 @@
        "selection": "yes",
        "label": "Both teams score",
        "probability": 0.6472,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "2-6"
       },
       {
        "rank": 3,
@@ -11376,8 +12454,8 @@
        "selection": "yes",
        "label": "Both teams score",
        "probability": 0.6388,
-       "state": "pending",
-       "score": null
+       "state": "lost",
+       "score": "0-2"
       },
       {
        "rank": 4,
@@ -11390,8 +12468,8 @@
        "selection": "yes",
        "label": "Both teams score",
        "probability": 0.6297,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "1-4"
       },
       {
        "rank": 5,
@@ -11404,8 +12482,8 @@
        "selection": "yes",
        "label": "Both teams score",
        "probability": 0.6268,
-       "state": "pending",
-       "score": null
+       "state": "lost",
+       "score": "4-0"
       },
       {
        "rank": 6,
@@ -11418,8 +12496,8 @@
        "selection": "yes",
        "label": "Both teams score",
        "probability": 0.6267,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "3-4"
       },
       {
        "rank": 7,
@@ -11432,8 +12510,8 @@
        "selection": "yes",
        "label": "Both teams score",
        "probability": 0.6241,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "4-1"
       },
       {
        "rank": 8,
@@ -11446,8 +12524,8 @@
        "selection": "yes",
        "label": "Both teams score",
        "probability": 0.6228,
-       "state": "pending",
-       "score": null
+       "state": "lost",
+       "score": "0-0"
       },
       {
        "rank": 9,
@@ -11460,8 +12538,8 @@
        "selection": "yes",
        "label": "Both teams score",
        "probability": 0.6169,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "1-1"
       },
       {
        "rank": 10,
@@ -11474,8 +12552,8 @@
        "selection": "yes",
        "label": "Both teams score",
        "probability": 0.6163,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "2-2"
       }
      ]
     },
@@ -13021,9 +14099,9 @@
     }
    ],
    "record": {
-    "weeks": 10,
-    "picks": 100,
-    "won": 66,
+    "weeks": 11,
+    "picks": 110,
+    "won": 73,
     "half_won": 0,
     "perfect_weeks": 0
    }
@@ -13033,9 +14111,9 @@
    "description": "Likeliest Asian handicap picks priced @1.70-2.10.",
    "weeks": [
     {
-     "week_start": "2026-12-22",
-     "week_end": "2026-12-28",
-     "locked_at": "2026-12-23T05:48:36.518259Z",
+     "week_start": "2026-12-29",
+     "week_end": "2027-01-04",
+     "locked_at": "2026-12-31T08:38:51.266774Z",
      "won": 0,
      "half_won": 0,
      "push": 0,
@@ -13043,6 +14121,160 @@
      "lost": 0,
      "void": 0,
      "pending": 10,
+     "picks": [
+      {
+       "rank": 1,
+       "match_id": "aaa74d8f146f",
+       "league": "F2",
+       "kickoff": "2027-01-04T19:45:00Z",
+       "home": "Annecy",
+       "away": "St Etienne",
+       "market": "ah",
+       "selection": "away:-0",
+       "label": "St Etienne 0",
+       "probability": 0.588,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 2,
+       "match_id": "946f52c115c8",
+       "league": "E1",
+       "kickoff": "2027-01-01T15:00:00Z",
+       "home": "Wrexham",
+       "away": "Bolton",
+       "market": "ah",
+       "selection": "home:-0.25",
+       "label": "Wrexham \u22120.25",
+       "probability": 0.5868,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 3,
+       "match_id": "28a384b1dcae",
+       "league": "SP2",
+       "kickoff": "2027-01-03T17:30:00Z",
+       "home": "Oviedo",
+       "away": "Castellon",
+       "market": "ah",
+       "selection": "home:0.5",
+       "label": "Oviedo +0.5",
+       "probability": 0.5867,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 4,
+       "match_id": "31eaa6711e28",
+       "league": "E1",
+       "kickoff": "2027-01-01T15:00:00Z",
+       "home": "Middlesbrough",
+       "away": "Preston",
+       "market": "ah",
+       "selection": "home:-0.75",
+       "label": "Middlesbrough \u22120.75",
+       "probability": 0.5859,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 5,
+       "match_id": "d6880b3d7520",
+       "league": "E0",
+       "kickoff": "2027-01-01T20:00:00Z",
+       "home": "Leeds",
+       "away": "Everton",
+       "market": "ah",
+       "selection": "away:0.75",
+       "label": "Everton +0.75",
+       "probability": 0.5853,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 6,
+       "match_id": "84605ccfdac0",
+       "league": "E0",
+       "kickoff": "2027-01-02T15:00:00Z",
+       "home": "Arsenal",
+       "away": "Ipswich",
+       "market": "ah",
+       "selection": "home:-1.5",
+       "label": "Arsenal \u22121.5",
+       "probability": 0.585,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 7,
+       "match_id": "85d7a664d8be",
+       "league": "F1",
+       "kickoff": "2027-01-02T16:00:00Z",
+       "home": "Brest",
+       "away": "Marseille",
+       "market": "ah",
+       "selection": "away:-0",
+       "label": "Marseille 0",
+       "probability": 0.5843,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 8,
+       "match_id": "ffd7ef9b3467",
+       "league": "SP2",
+       "kickoff": "2027-01-03T13:00:00Z",
+       "home": "Cordoba",
+       "away": "Andorra",
+       "market": "ah",
+       "selection": "home:-0.25",
+       "label": "Cordoba \u22120.25",
+       "probability": 0.5835,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 9,
+       "match_id": "28d5e44b0b99",
+       "league": "SP1",
+       "kickoff": "2027-01-03T13:00:00Z",
+       "home": "Villarreal",
+       "away": "Sevilla",
+       "market": "ah",
+       "selection": "home:-0.5",
+       "label": "Villarreal \u22120.5",
+       "probability": 0.5829,
+       "state": "pending",
+       "score": null
+      },
+      {
+       "rank": 10,
+       "match_id": "ae2dd134a71a",
+       "league": "SP1",
+       "kickoff": "2027-01-02T17:30:00Z",
+       "home": "Sociedad",
+       "away": "Osasuna",
+       "market": "ah",
+       "selection": "home:-0.25",
+       "label": "Sociedad \u22120.25",
+       "probability": 0.5828,
+       "state": "pending",
+       "score": null
+      }
+     ]
+    },
+    {
+     "week_start": "2026-12-22",
+     "week_end": "2026-12-28",
+     "locked_at": "2026-12-23T05:48:36.518259Z",
+     "won": 2,
+     "half_won": 0,
+     "push": 0,
+     "half_lost": 0,
+     "lost": 0,
+     "void": 0,
+     "pending": 8,
      "picks": [
       {
        "rank": 1,
@@ -13083,8 +14315,8 @@
        "selection": "away:0.5",
        "label": "Westerlo +0.5",
        "probability": 0.5865,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "0-0"
       },
       {
        "rank": 4,
@@ -13153,8 +14385,8 @@
        "selection": "away:1.5",
        "label": "Charleroi +1.5",
        "probability": 0.5814,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "2-2"
       },
       {
        "rank": 9,
@@ -13190,13 +14422,13 @@
      "week_start": "2026-12-15",
      "week_end": "2026-12-21",
      "locked_at": "2026-12-15T07:56:27.418559Z",
-     "won": 1,
+     "won": 6,
      "half_won": 0,
      "push": 0,
      "half_lost": 0,
-     "lost": 0,
+     "lost": 4,
      "void": 0,
-     "pending": 9,
+     "pending": 0,
      "picks": [
       {
        "rank": 1,
@@ -13209,8 +14441,8 @@
        "selection": "away:0.5",
        "label": "Magdeburg +0.5",
        "probability": 0.5881,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "2-3"
       },
       {
        "rank": 2,
@@ -13223,8 +14455,8 @@
        "selection": "away:0.25",
        "label": "Groningen +0.25",
        "probability": 0.587,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "1-2"
       },
       {
        "rank": 3,
@@ -13237,8 +14469,8 @@
        "selection": "away:1.5",
        "label": "Virtus Entella +1.5",
        "probability": 0.5869,
-       "state": "pending",
-       "score": null
+       "state": "lost",
+       "score": "5-0"
       },
       {
        "rank": 4,
@@ -13251,8 +14483,8 @@
        "selection": "home:-0.5",
        "label": "Southampton \u22120.5",
        "probability": 0.5869,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "3-2"
       },
       {
        "rank": 5,
@@ -13279,8 +14511,8 @@
        "selection": "away:0.75",
        "label": "Hearts +0.75",
        "probability": 0.5857,
-       "state": "pending",
-       "score": null
+       "state": "lost",
+       "score": "4-1"
       },
       {
        "rank": 7,
@@ -13293,8 +14525,8 @@
        "selection": "away:0.5",
        "label": "Atromitos +0.5",
        "probability": 0.5854,
-       "state": "pending",
-       "score": null
+       "state": "lost",
+       "score": "2-1"
       },
       {
        "rank": 8,
@@ -13307,8 +14539,8 @@
        "selection": "away:1.25",
        "label": "Valladolid +1.25",
        "probability": 0.5851,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "1-3"
       },
       {
        "rank": 9,
@@ -13321,8 +14553,8 @@
        "selection": "away:0.25",
        "label": "Bolton +0.25",
        "probability": 0.5848,
-       "state": "pending",
-       "score": null
+       "state": "lost",
+       "score": "3-2"
       },
       {
        "rank": 10,
@@ -13335,8 +14567,8 @@
        "selection": "away:1",
        "label": "Gaziantep +1",
        "probability": 0.5843,
-       "state": "pending",
-       "score": null
+       "state": "won",
+       "score": "1-1"
       }
      ]
     },
@@ -14882,9 +16114,9 @@
     }
    ],
    "record": {
-    "weeks": 10,
-    "picks": 97,
-    "won": 46,
+    "weeks": 11,
+    "picks": 108,
+    "won": 53,
     "half_won": 9,
     "perfect_weeks": 0
    }
